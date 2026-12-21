@@ -9,4 +9,4 @@
 Para empezar su aplicación: [plantilla](https://github.com/spfc-apps/plantilla-app-spfc) → «Use this template».
 Para compartirla: [galería](https://github.com/spfc-apps/galeria-apps).
 
-Material de José Joaquín Machí Ribes, David Berlana y Anna Muñoz Bono, preparado con Claude Code y Claude Science. Ejemplo docente, no validado para uso clínico.
+Material de José Joaquín Machí Ribes, David Berlana Martín y Anna Muñoz Bono, preparado con Claude Code y Claude Science. Ejemplo docente, no validado para uso clínico.
