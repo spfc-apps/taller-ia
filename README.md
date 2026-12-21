@@ -4,7 +4,9 @@
 
 - `index.html`: el curso completo, con todos los prompts listos para copiar.
 - `Temario_Taller_IA_SPFC_2027.pdf`: el temario punto por punto, para imprimir.
-- `prompts/`: cada prompt en su fichero.
+- `prompts/` y `Prompts_Taller_IA_SPFC.zip`: cada prompt en su fichero.
+- `Sesiones_Taller_IA_SPFC.html` y `Guion_Taller_IA_SPFC.pdf`: el texto de las sesiones (lo que dicen los docentes en cada diapositiva).
+- `Presentacion_Taller_IA_SPFC.pptx` y `.pdf`: la presentación, con el texto de cada sesión en las notas.
 
 Para empezar su aplicación: [plantilla](https://github.com/spfc-apps/plantilla-app-spfc) → «Use this template».
 Para compartirla: [galería](https://github.com/spfc-apps/galeria-apps).
