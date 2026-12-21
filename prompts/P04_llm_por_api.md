@@ -9,4 +9,4 @@ Después guíame paso a paso (la clave ya la creé en openrouter.ai durante la p
 4. Comprobar `curl -s http://localhost:8000/api/asistente/estado`.
 5. Hacer una pregunta de prueba desde la pantalla (botón «IA», abajo a la derecha): «¿Qué tablas tengo y cuántas filas tiene cada una?».
 
-Luego enséñame cómo cambiar de modelo o de proveedor sin tocar el código (LLM_BASE_URL, LLM_MODEL), con tres ejemplos: OpenRouter gratis, Ollama local y un proveedor de pago. Recuérdame que los modelos gratuitos de OpenRouter no son necesariamente de retención cero, que tengo unas 50 peticiones al día (una pregunta con 3 herramientas gasta unas 4), y que con datos reales esta app no se usa.
+Luego enséñame cómo cambiar de modelo o de proveedor sin tocar el código (LLM_BASE_URL, LLM_MODEL), con tres ejemplos: OpenRouter gratis, Ollama local (sólo en mi laptop de 8 GB o más: dentro del Codespace es demasiado lento) y un proveedor de pago. Recuérdame que los modelos gratuitos de OpenRouter no son necesariamente de retención cero, que tengo unas 50 peticiones al día (una pregunta con 3 herramientas gasta unas 4), y que con datos reales esta app no se usa.
