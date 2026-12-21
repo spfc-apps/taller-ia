@@ -413,7 +413,7 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <li><strong>Demostración del punto de llegada</strong> (10 min): una app terminada en el celular, con el asistente consultando sus tablas y PubMed.</li>
 <li><strong>Las reglas de oro</strong> (15 min):
    - <strong>Sólo pacientes inventados.</strong> Los datos de salud son <em>datos sensibles</em> según la Ley 29733 y su reglamento (DS 016-2024-JUS). Ni siquiera «anonimizados a mano».
-   - <strong>Todo lo que lee la IA viaja a su proveedor</strong>: lo que escribe, los archivos que abre y lo que devuelven sus tablas a través del MCP.
+   - <strong>Todo lo que lee la IA viaja a su proveedor</strong>: lo que escribe, los archivos que abre y lo que devuelven sus tablas a través del MCP. Y algunos modelos gratuitos guardan o entrenan con lo que reciben.
    - <strong>Las claves nunca van al repositorio</strong> ni a la conversación.
    - <strong>Herramienta docente, no clínica.</strong> La Ley 29459 incluye el software en la definición de dispositivo médico, y el reglamento de la Ley 31814 (DS 115-2025-PCM) exige supervisión humana en las decisiones de salud.
    - <strong>Cada comando se aprueba uno a uno, leyéndolo.</strong></li>
@@ -530,7 +530,8 @@ Su IA de terminal ─► servidor MCP «mi_app» ─┘
 <ol>
 <li>Guarde su clave de OpenRouter como <strong>secreto personal de Codespaces</strong>: su foto (arriba a la derecha) → <strong>Settings → Codespaces → Secrets → New secret</strong>, nombre <code>LLM_API_KEY</code>, y en «Repository access» elija su repositorio de práctica. Reinicie el Codespace. (Así la clave sirve también para su app: en el bloque 7 sólo tendrá que añadir el repositorio nuevo a ese secreto.)</li>
 </ol>
-<p><strong>Presupuesto del día:</strong> OpenRouter gratis da 50 peticiones al día, y una pregunta que usa 3 herramientas gasta unas 4. Unas 10 preguntas al asistente: úselas bien.
+<p><strong>Presupuesto del día:</strong> OpenRouter gratis da 50 peticiones al día, y una pregunta que usa 3 herramientas gasta unas 4. Unas 10 preguntas al asistente: úselas bien. Para ahorrar, el asistente sólo envía al modelo las herramientas de sus tablas, salvo que la pregunta pida una fuente (PubMed, ficha, efectos adversos, ensayos, RxNorm).</p>
+<p><strong>Privacidad de OpenRouter (criterio del taller):</strong> se usa el modelo gratuito de la lista del día que admita herramientas <strong>sin</strong> activar el permiso de proveedores que guardan o entrenan con los datos. Si ese día no hay ninguno, se activa ese permiso <strong>diciéndolo en voz alta</strong>, sólo porque los datos son inventados, y se vuelve a desactivar en el bloque 9. Nunca se activa sin decirlo. «Retención cero» es la regla para la IA de terminal; para el asistente se dice lo que hay.
 2. Pregunte al asistente (botón <strong>IA</strong>): «¿Cuántos pacientes inventados tienen el aclaramiento por debajo de 30?». Mire qué herramientas usó (aparecen bajo la respuesta).
 3. En OpenCode: «Usa el MCP mi_app y describe mis tablas».
 4. Una pregunta con API externa: «¿Cuáles son las reacciones adversas más notificadas de vancomycin en FAERS?».</p>
@@ -738,6 +739,7 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 
 <ul>
 <li>Escriba su <strong>plan de réplica</strong>: a quién, cuándo (en los próximos 30 días), en qué ruta y con qué app de ejemplo.</li>
+<li>Si activó en OpenRouter el permiso de proveedores que guardan datos, <strong>desactívelo</strong> (openrouter.ai → Settings → Privacy).</li>
 <li><strong>Detenga el Codespace de su app y BORRE los demás</strong> (el de la preparación previa y el de práctica; los repositorios se quedan): cada Codespace ocupa unos 6,5 GB, también detenido, y la cuota gratuita de almacenamiento es de 15 GB al mes.</li>
 <li>Compruebe que su clave no está en ningún sitio visible.</li>
 <li>Recoja el kit para llevar a casa y rellene la encuesta.</li>
