@@ -7,7 +7,7 @@
    PICTURE la franja de cabecera con la jornada dibujada como línea de tiempo de 10 bloques
    COLOUR blanco, tinta #111827, verde SIGFAR #5B2C8A / #3B1260, verde suave #EDE7F6, ámbar #B54708 para avisos
    TYPE Inter para todo; JetBrains Mono para prompts y comandos
-   LAYOUT portátil: índice 240 px + contenido 760 px; móvil: índice arriba plegable, contenido a todo el ancho */
+   LAYOUT laptop: índice 240 px + contenido 760 px; celular: índice arriba plegable, contenido a todo el ancho */
 :root { --v:#5B2C8A; --vo:#3B1260; --vm:#B39DDB; --vs:#EDE7F6; --t:#111827; --g:#4B5563; --b:#E5E7EB; --f:#F7F9FA; --a:#B54708; --as:#FBEBD7; --fondo:#ffffff; --tarjeta:#ffffff; }
 [data-theme="dark"] { --t:#E5E7EB; --g:#A3ADB8; --b:#2B3440; --f:#161C22; --vs:#241433; --vo:#B39DDB; --fondo:#0D1216; --tarjeta:#121A20; --as:#3A2610; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --t:#E5E7EB; --g:#A3ADB8; --b:#2B3440; --f:#161C22; --vs:#241433; --vo:#B39DDB; --fondo:#0D1216; --tarjeta:#121A20; --as:#3A2610; } }
@@ -41,8 +41,8 @@ h2 { font-size: 26px; line-height: 1.15; letter-spacing: -.015em; color: var(--v
 h3 { font-size: 18px; color: var(--v); margin: 22px 0 8px; }
 p { margin: 0 0 12px; }
 li { margin-bottom: 4px; }
-code { font: 500 14px "JetBrains Mono", ui-monospace, Menlo, monospace; background: var(--f); border: 1px solid var(--b); border-radius: 4px; padding: 0 4px; overflow-wrap: anywhere; }
-pre { font: 13.5px/1.5 "JetBrains Mono", ui-monospace, Menlo, monospace; background: var(--f); border: 1px solid var(--b); border-radius: 8px; padding: 12px 14px; overflow-x: auto; white-space: pre; }
+code { font-variant-ligatures: none; font: 500 14px "JetBrains Mono", ui-monospace, Menlo, monospace; background: var(--f); border: 1px solid var(--b); border-radius: 4px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { font-variant-ligatures: none; font: 13.5px/1.5 "JetBrains Mono", ui-monospace, Menlo, monospace; background: var(--f); border: 1px solid var(--b); border-radius: 8px; padding: 12px 14px; overflow-x: auto; white-space: pre; }
 .tabla { overflow-x: auto; margin: 6px 0 16px; }
 table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
 th { background: #5B2C8A; color: #fff; text-align: left; padding: 8px 10px; font-weight: 600; }
@@ -72,9 +72,9 @@ input[type=checkbox] { accent-color: #5B2C8A; }
 <h2>1. Cree su cuenta personal de GitHub (10 min)</h2>
 <ol>
 <li>Entre en <strong>github.com/signup</strong> y cree una cuenta <strong>personal</strong> (no la de su hospital): correo, contraseña y nombre de usuario.</li>
-<li>Active la <strong>verificación en dos pasos</strong>: su foto (arriba a la derecha) → <strong>Settings → Password and authentication → Enable two-factor authentication</strong>. Use una app del móvil (Google Authenticator, Microsoft Authenticator) o SMS.</li>
-<li><strong>Guarde los códigos de recuperación</strong> en un sitio seguro: sin ellos, si pierde el móvil, pierde la cuenta.</li>
-<li>Inicie sesión también en el navegador de su <strong>móvil</strong>.</li>
+<li>Active la <strong>verificación en dos pasos</strong>: su foto (arriba a la derecha) → <strong>Settings → Password and authentication → Enable two-factor authentication</strong>. Use una app del celular (Google Authenticator, Microsoft Authenticator) o SMS.</li>
+<li><strong>Guarde los códigos de recuperación</strong> en un sitio seguro: sin ellos, si pierde el celular, pierde la cuenta.</li>
+<li>Inicie sesión también en el navegador de su <strong>celular</strong>.</li>
 </ol>
 <h2>2. Abra una vez su primer Codespace (10 min)</h2>
 <ol>
@@ -90,7 +90,7 @@ input[type=checkbox] { accent-color: #5B2C8A; }
 <li><strong>Copie la clave y guárdela en una nota privada</strong> o en su gestor de contraseñas. <strong>No se la envíe a nadie</strong>, ni a los docentes, ni por WhatsApp. La usará el día del taller.</li>
 </ol>
 <h2>4. Pruebe su conexión (5 min)</h2>
-<p>Abra de nuevo <strong>github.com/codespaces</strong> con la wifi de casa y con los datos de su móvil (compartiendo internet). Si con alguna de las dos va muy lento, avísenos en el foro.</p>
+<p>Abra de nuevo <strong>github.com/codespaces</strong> con la wifi de casa y con los datos de su celular (compartiendo internet). Si con alguna de las dos va muy lento, avísenos en el foro.</p>
 <h2>5. Piense y envíe su idea (15 min)</h2>
 <p>En <strong>github.com/spfc-apps/galeria-apps → Issues → New issue → «Ficha de la idea de mi aplicación»</strong> responda a las 6 preguntas: el problema, cómo se hace hoy, su primera tabla, la regla, qué le preguntaría al asistente y los límites. <strong>Sólo datos inventados.</strong> Los docentes le contestarán ahí mismo, y si la idea es muy grande, le ayudarán a recortarla para empezar el día del taller. Si no tiene idea, elija una del banco de ideas del curso.</p>
 <h2>6. Lea las reglas de oro y vea el vídeo (10 min)</h2>
@@ -102,5 +102,5 @@ input[type=checkbox] { accent-color: #5B2C8A; }
 <li><strong>Cada comando de la IA se lee antes de aprobarlo</strong>, y el botón de merge lo pulsa usted.</li>
 </ul>
 <p>Vídeo de 15 minutos «Repositorio, issue y pull request»: <strong>[se publicará aquí]</strong>.</p>
-<p><strong>El día del taller traiga:</strong> el portátil (cualquiera sirve) y el móvil, cargados y con sus cargadores, y Chrome o Edge actualizados.</p>
+<p><strong>El día del taller traiga:</strong> la laptop (cualquiera sirve) y el celular, cargados y con sus cargadores, y Chrome o Edge actualizados.</p>
 <p><em>Opcional: si piensa pagar un plan de IA (unos 10 o 20 USD al mes), compruebe antes que su tarjeta pasa el pago, pero no lo active hasta después del taller.</em></p></main></body></html>

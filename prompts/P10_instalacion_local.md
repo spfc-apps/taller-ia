@@ -1,4 +1,4 @@
-Quiero trabajar con mi aplicación en MI portátil, sin Codespaces. Mi sistema es [Windows 11 / Windows 10 / macOS] y tengo [8 / 16 / 32] GB de RAM.
+Quiero trabajar con mi aplicación en MI laptop, sin Codespaces. Mi sistema es [Windows 11 / Windows 10 / macOS] y tengo [8 / 16 / 32] GB de RAM.
 
 Antes de instalar nada:
 1. Comprueba mi equipo (sistema, RAM libre, espacio en disco, si la virtualización está activada) y dime si cumple: Docker Desktop pide 8 GB de RAM y, en Windows, WSL 2. Si no cumple, dímelo claramente y recomiéndame seguir con Codespaces.

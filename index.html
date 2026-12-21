@@ -13,7 +13,7 @@
    PICTURE la franja de cabecera con la jornada dibujada como línea de tiempo de 10 bloques
    COLOUR blanco, tinta #111827, verde SIGFAR #5B2C8A / #3B1260, verde suave #EDE7F6, ámbar #B54708 para avisos
    TYPE Inter para todo; JetBrains Mono para prompts y comandos
-   LAYOUT portátil: índice 240 px + contenido 760 px; móvil: índice arriba plegable, contenido a todo el ancho */
+   LAYOUT laptop: índice 240 px + contenido 760 px; celular: índice arriba plegable, contenido a todo el ancho */
 :root { --v:#5B2C8A; --vo:#3B1260; --vm:#B39DDB; --vs:#EDE7F6; --t:#111827; --g:#4B5563; --b:#E5E7EB; --f:#F7F9FA; --a:#B54708; --as:#FBEBD7; --fondo:#ffffff; --tarjeta:#ffffff; }
 [data-theme="dark"] { --t:#E5E7EB; --g:#A3ADB8; --b:#2B3440; --f:#161C22; --vs:#241433; --vo:#B39DDB; --fondo:#0D1216; --tarjeta:#121A20; --as:#3A2610; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --t:#E5E7EB; --g:#A3ADB8; --b:#2B3440; --f:#161C22; --vs:#241433; --vo:#B39DDB; --fondo:#0D1216; --tarjeta:#121A20; --as:#3A2610; } }
@@ -47,8 +47,8 @@ h2 { font-size: 26px; line-height: 1.15; letter-spacing: -.015em; color: var(--v
 h3 { font-size: 18px; color: var(--v); margin: 22px 0 8px; }
 p { margin: 0 0 12px; }
 li { margin-bottom: 4px; }
-code { font: 500 14px "JetBrains Mono", ui-monospace, Menlo, monospace; background: var(--f); border: 1px solid var(--b); border-radius: 4px; padding: 0 4px; overflow-wrap: anywhere; }
-pre { font: 13.5px/1.5 "JetBrains Mono", ui-monospace, Menlo, monospace; background: var(--f); border: 1px solid var(--b); border-radius: 8px; padding: 12px 14px; overflow-x: auto; white-space: pre; }
+code { font-variant-ligatures: none; font: 500 14px "JetBrains Mono", ui-monospace, Menlo, monospace; background: var(--f); border: 1px solid var(--b); border-radius: 4px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { font-variant-ligatures: none; font: 13.5px/1.5 "JetBrains Mono", ui-monospace, Menlo, monospace; background: var(--f); border: 1px solid var(--b); border-radius: 8px; padding: 12px 14px; overflow-x: auto; white-space: pre; }
 .tabla { overflow-x: auto; margin: 6px 0 16px; }
 table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
 th { background: #5B2C8A; color: #fff; text-align: left; padding: 8px 10px; font-weight: 600; }
@@ -87,22 +87,22 @@ input[type=checkbox] { accent-color: #5B2C8A; }
     <a href="index.html" download="Curso_Taller_IA_SPFC.html">Curso completo<small>HTML</small></a>
     <a href="Temario_Taller_IA_SPFC_2027.pdf" download>Temario<small>PDF</small></a>
     <a href="Sesiones_Taller_IA_SPFC.html" download>Texto de las sesiones<small>HTML</small></a>
-    <a href="Guion_Taller_IA_SPFC.pdf" download>Texto de las sesiones<small>PDF</small></a>
+    <a href="Sesiones_Taller_IA_SPFC.pdf" download>Texto de las sesiones<small>PDF</small></a>
     <a href="Presentacion_Taller_IA_SPFC.pptx" download>Presentación<small>PowerPoint</small></a>
     <a href="Presentacion_Taller_IA_SPFC.pdf" download>Presentación<small>PDF</small></a>
     <a href="Prompts_Taller_IA_SPFC.zip" download>Todos los prompts<small>ZIP</small></a>
     <a href="https://github.com/spfc-apps/plantilla-app-spfc">Plantilla<small>repositorio</small></a>
     <a href="https://github.com/spfc-apps/galeria-apps">Galería<small>repositorio</small></a>
   </nav>
-  <div class="linea" aria-label="La jornada en 10 bloques"><a href="#3-bloque-0-llegada-y-comprobacion-08-30-"><b>0</b>Llegada</a><a href="#4-bloque-1-por-que-y-reglas-de-oro-09-00"><b>1</b>Reglas de oro</a><a href="#5-bloque-2-su-entorno-09-30-10-15"><b>2</b>Su entorno</a><a href="#6-bloque-3-el-ciclo-de-github-con-la-ia-"><b>3</b>Ciclo GitHub</a><a href="#7-bloque-4-la-ia-mira-la-pantalla-11-30-"><b>4</b>Navegador</a><a href="#8-bloque-5-un-llm-por-api-el-asistente-c"><b>5</b>LLM, MCP, APIs</a><a href="#9-bloque-6-su-app-en-el-movil-14-00-14-2"><b>6</b>Móvil</a><a href="#10-bloque-7-empiece-su-aplicacion-14-20-"><b>7</b>SU app</a><a href="#11-bloque-8-ensenar-a-otros-16-00-16-45"><b>8</b>Enseñar</a><a href="#12-bloque-9-galeria-cierre-y-plan-de-rep"><b>9</b>Cierre</a></div>
+  <div class="linea" aria-label="La jornada en 10 bloques"><a href="#bloque-0"><b>0</b>Llegada</a><a href="#bloque-1"><b>1</b>Reglas de oro</a><a href="#bloque-2"><b>2</b>Su entorno</a><a href="#bloque-3"><b>3</b>Ciclo GitHub</a><a href="#bloque-4"><b>4</b>Navegador</a><a href="#bloque-5"><b>5</b>LLM, MCP, APIs</a><a href="#bloque-6"><b>6</b>Celular</a><a href="#bloque-7"><b>7</b>SU app</a><a href="#bloque-8"><b>8</b>Enseñar</a><a href="#bloque-9"><b>9</b>Cierre</a></div>
 </header>
 <div class="cuerpo">
-  <nav class="indice" id="indice"><div class="t" id="indice-t">Índice</div><a href="#todos-los-prompts">Todos los prompts</a><a href="#1-programa-de-la-jornada">Programa de la jornada</a><a href="#2-que-necesita-y-cuanto-cuesta">Qué necesita y cuánto cuesta</a><a href="#3-bloque-0-llegada-y-comprobacion-08-30-">Bloque 0 · Llegada y comprobación</a><a href="#4-bloque-1-por-que-y-reglas-de-oro-09-00">Bloque 1 · Por qué y reglas de oro</a><a href="#5-bloque-2-su-entorno-09-30-10-15">Bloque 2 · Su entorno</a><a href="#6-bloque-3-el-ciclo-de-github-con-la-ia-">Bloque 3 · El ciclo de GitHub con la IA</a><a href="#7-bloque-4-la-ia-mira-la-pantalla-11-30-">Bloque 4 · La IA mira la pantalla</a><a href="#8-bloque-5-un-llm-por-api-el-asistente-c">Bloque 5 · Un LLM por API, el asistente con MCP y las APIs gratuitas</a><a href="#9-bloque-6-su-app-en-el-movil-14-00-14-2">Bloque 6 · Su app en el móvil</a><a href="#10-bloque-7-empiece-su-aplicacion-14-20-">Bloque 7 · Empiece SU aplicación</a><a href="#11-bloque-8-ensenar-a-otros-16-00-16-45">Bloque 8 · Enseñar a otros</a><a href="#12-bloque-9-galeria-cierre-y-plan-de-rep">Bloque 9 · Galería, cierre y plan de réplica</a><a href="#13-antes-del-taller">Antes del taller</a><a href="#14-banco-de-12-ideas-de-aplicaciones">Banco de 12 ideas de aplicaciones</a><a href="#15-rubricas">Rúbricas</a><a href="#16-despues-del-taller">Después del taller</a><a href="#17-descargas-y-enlaces">Descargas y enlaces</a><a href="#18-glosario">Glosario</a><a href="#19-que-esta-probado-y-que-no">Qué está probado y qué no</a></nav>
+  <nav class="indice" id="indice"><div class="t" id="indice-t">Índice</div><a href="#todos-los-prompts">Todos los prompts</a><a href="#programa-de-la-jornada">Programa de la jornada</a><a href="#que-necesita-y-cuanto-cuesta">Qué necesita y cuánto cuesta</a><a href="#bloque-0">Bloque 0 · Llegada y comprobación</a><a href="#bloque-1">Bloque 1 · Por qué y reglas de oro</a><a href="#bloque-2">Bloque 2 · Su entorno</a><a href="#bloque-3">Bloque 3 · El ciclo de GitHub con la IA</a><a href="#bloque-4">Bloque 4 · La IA mira la pantalla</a><a href="#bloque-5">Bloque 5 · Un LLM por API, el asistente con MCP y las APIs gratuitas</a><a href="#bloque-6">Bloque 6 · Su app en el celular</a><a href="#bloque-7">Bloque 7 · Empiece SU aplicación</a><a href="#bloque-8">Bloque 8 · Enseñar a otros</a><a href="#bloque-9">Bloque 9 · Galería, cierre y plan de réplica</a><a href="#antes-del-taller">Antes del taller</a><a href="#banco-de-12-ideas-de-aplicacione">Banco de 12 ideas de aplicaciones</a><a href="#rubricas">Rúbricas</a><a href="#despues-del-taller">Después del taller</a><a href="#descargas-y-enlaces">Descargas y enlaces</a><a href="#glosario">Glosario</a><a href="#que-esta-probado-y-que-no">Qué está probado y qué no</a></nav>
   <main>
     <div class="intro"><p><strong>Lima, marzo de 2027 · Taller para formadores · 3 jornadas iguales, 6 miembros por jornada (18 en total)</strong>
 Docentes: José Joaquín Machí Ribes (Ximo), especialista en farmacia hospitalaria (Consorcio Hospital General Universitario de Valencia); David Berlana Martín, especialista en farmacia hospitalaria (Hospital Universitari Vall d'Hebron, Barcelona); y Anna Muñoz Bono, analista de datos. Material preparado con Claude Code y Claude Science.</p>
 <blockquote>
-<p><strong>Lo que se lleva cada asistente al terminar el día:</strong> su propia aplicación EMPEZADA en un repositorio privado de GitHub (su primera tabla funcionando, un pull request fusionado con las pruebas en verde y los siguientes pasos escritos como issues), con asistente de IA, servidor MCP de sus tablas, conexión a fuentes públicas de medicamentos y versión para el móvil. Y sabe enseñarlo a otro miembro de la SPFC.</p>
+<p><strong>Lo que se lleva cada asistente al terminar el día:</strong> su propia aplicación EMPEZADA en un repositorio privado de GitHub (su primera tabla funcionando, un pull request fusionado con las pruebas en verde y los siguientes pasos escritos como issues), con asistente de IA, servidor MCP de sus tablas, conexión a fuentes públicas de medicamentos y versión para celular. Y sabe enseñarlo a otro miembro de la SPFC.</p>
 <p><strong>Reglas de oro.</strong> Sólo pacientes inventados. Las claves nunca van al repositorio ni a la conversación. Todo lo que lee la IA viaja a su proveedor. Es una herramienta docente, no clínica. Cada comando de la IA se lee antes de aprobarlo. El merge lo pulsa usted.</p>
 </blockquote></div>
     <section id="todos-los-prompts"><h2>Todos los prompts, listos para copiar</h2><p>Pulse <b>Copiar</b> y péguelo en su IA de terminal (OpenCode, Claude Code, Copilot CLI…). Lo que va entre corchetes [así] lo cambia usted antes de enviarlo.</p><div class="prompt" ><div class="pt"><span>Prompt 01 · Arranque en Codespaces</span><button type="button" class="copiar" data-p="2-P01">Copiar</button></div><pre id="txt2-P01">Hola. Soy farmacéutico clínico de la SPFC y no sé programar: explícame cada paso con palabras sencillas y en español.
@@ -113,49 +113,49 @@ Estamos en un GitHub Codespace de MI repositorio privado, creado desde la planti
 2. Comprueba que la aplicación está arrancada: `docker compose ps`. Si no lo está, arráncala con `docker compose up -d` y espera a que los tres servicios estén «healthy».
 3. Comprueba la API con `curl -s http://localhost:8000/api/salud` y pasa las pruebas: `docker compose exec -T api pytest -q` y `docker compose exec -T web npm test`.
 4. Dime cómo abro la pantalla (pestaña «Puertos», puerto 5173) y qué debería ver.
-5. Comprueba que GitHub CLI funciona en este repositorio con `gh repo view` y crea el primer issue: título «Bienvenida: mi aplicación arranca», con el resultado de las pruebas en el cuerpo.
+5. Comprueba que GitHub CLI funciona en este repositorio con `gh repo view` y crea el primer issue: título «Bienvenida: mi aplicación arranca», con el resultado de las pruebas en el cuerpo. (Lo cerrará el primer pull request del bloque 3, con «Closes #1».)
 
-No cambies ningún fichero todavía. Al terminar, dime en 3 líneas qué ha funcionado y qué no.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 02 · Ciclo de GitHub (issue → PR → merge)</span><button type="button" class="copiar" data-p="2-P02">Copiar</button></div><pre id="txt2-P02">Quiero un cambio pequeño en mi aplicación: [ESCRIBA AQUÍ EL CAMBIO. Ejemplo: «que la tabla de cálculos guardados muestre también la fecha y la hora de cada cálculo»].
+No cambies ningún archivo todavía. Al terminar, dime en 3 líneas qué ha funcionado y qué no.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 02 · Ciclo de GitHub (issue → PR → merge)</span><button type="button" class="copiar" data-p="2-P02">Copiar</button></div><pre id="txt2-P02">Quiero un cambio pequeño en mi aplicación: [ESCRIBA AQUÍ EL CAMBIO. Ejemplo: «que la tabla de cálculos guardados muestre también la fecha y la hora de cada cálculo»].
 
 Hazlo siguiendo EXACTAMENTE el ciclo de AGENTS.md, y avísame en cada paso de lo que haces:
 1. Crea el issue con qué quiero y cómo sabré que está hecho.
 2. Crea la rama desde main.
 3. Escribe primero la prueba y después el cambio.
 4. Pasa las pruebas, comprueba la API y mira la pantalla con el navegador.
-5. Haz el commit en español (Conventional Commits) añadiendo los ficheros por su nombre.
+5. Haz el commit en español (Conventional Commits) añadiendo los archivos por su nombre.
 6. Abre el pull request con «Closes #N» al final.
 7. Espera a que GitHub Actions pase (`gh pr checks --watch`). Si falla, arréglalo en la misma rama.
-8. Antes del merge, PARA y pregúntame. Cuando yo diga «sí», haz el merge (squash) y vuelve a main.
+8. PARA antes del merge: yo reviso el pull request en la web («Files changed») y pulso «Squash and merge». Cuando te diga «hecho», vuelve a main y actualiza (`git switch main &amp;&amp; git pull`).
 
 Al final dame los enlaces del issue y del pull request.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 03 · La IA mira la pantalla</span><button type="button" class="copiar" data-p="2-P03">Copiar</button></div><pre id="txt2-P03">Usa la herramienta de navegador (servidor MCP «navegador») para comprobar mi aplicación como lo haría yo:
 
 1. Abre http://localhost:5173.
 2. Rellena el formulario con un paciente INVENTADO y guárdalo.
 3. Comprueba que aparece en la tabla con el valor correcto y dime el cálculo hecho a mano.
-4. Repite la visita con la pantalla de un móvil (390 × 844) y dime si algo se sale o no se lee.
+4. Repite la visita con la pantalla de un celular (390 × 844) y dime si algo se sale o no se lee.
 5. Haz una captura de cada tamaño y dime dónde las has guardado.
 
 Si encuentras un fallo, NO lo arregles todavía: descríbemelo y propónme un issue.
-Después ejecuta las pruebas de navegador del repositorio: `cd e2e &amp;&amp; npm install &amp;&amp; npx playwright install chromium &amp;&amp; npx playwright test`.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 04 · Conectar un LLM por API</span><button type="button" class="copiar" data-p="2-P04">Copiar</button></div><pre id="txt2-P04">Quiero que el asistente de mi aplicación funcione con un modelo de IA por API.
+Las pruebas automáticas de navegador del repositorio (carpeta e2e) las pasa GitHub en cada pull request: enséñame dónde se ven en la pestaña «Actions».</pre></div><div class="prompt" ><div class="pt"><span>Prompt 04 · Conectar un LLM por API</span><button type="button" class="copiar" data-p="2-P04">Copiar</button></div><pre id="txt2-P04">Quiero que el asistente de mi aplicación funcione con un modelo de IA por API.
 
 Explícame primero, en 6 líneas, cómo funciona: qué es una API, qué es una clave, por qué la clave va como secreto (o en .env) y nunca en el código ni en esta conversación, y qué datos salen hacia el proveedor.
 
-Después guíame paso a paso (yo haré lo que haya que hacer en la web y escribiré la clave yo mismo):
-1. Crear una cuenta en openrouter.ai y una clave en openrouter.ai/keys (con un tope de gasto de 0 USD si la web lo permite).
-2. Guardar la clave donde corresponde. En Codespaces: GitHub → mi repositorio → Settings → Secrets and variables → Codespaces → New repository secret, con el nombre LLM_API_KEY; después reiniciar el Codespace. En mi portátil: pegarla en el fichero .env, en LLM_API_KEY. NO me pidas la clave ni la escribas tú.
-3. Reiniciar la API: `docker compose up -d api`, y comprobar que la variable llega sin enseñarla: `docker compose exec -T api sh -c &#x27;test -n &quot;$LLM_API_KEY&quot; &amp;&amp; echo &quot;clave cargada&quot; || echo &quot;falta la clave&quot;&#x27;`.
+Después guíame paso a paso (la clave ya la creé en openrouter.ai durante la preparación previa; la escribo yo, NO me la pidas):
+1. Guardarla como secreto personal de Codespaces: mi foto → Settings → Codespaces → Secrets → New secret, nombre LLM_API_KEY, con acceso a este repositorio; después reiniciar el Codespace. (En mi laptop, en cambio, iría en el archivo .env, que nunca se sube.)
+2. Reiniciar la API: `docker compose up -d api`.
+3. Comprobar que la variable llega sin enseñarla: `docker compose exec -T api sh -c &#x27;test -n &quot;$LLM_API_KEY&quot; &amp;&amp; echo &quot;clave cargada&quot; || echo &quot;falta la clave&quot;&#x27;`.
 4. Comprobar `curl -s http://localhost:8000/api/asistente/estado`.
 5. Hacer una pregunta de prueba desde la pantalla (botón «IA», abajo a la derecha): «¿Qué tablas tengo y cuántas filas tiene cada una?».
 
-Luego enséñame cómo cambiar de modelo o de proveedor sin tocar el código (LLM_BASE_URL, LLM_MODEL), con tres ejemplos: OpenRouter gratis, Ollama local y un proveedor de pago. Recuérdame que con datos de pacientes reales no se usa ningún modelo gratuito.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 05 · El servidor MCP de sus tablas</span><button type="button" class="copiar" data-p="2-P05">Copiar</button></div><pre id="txt2-P05">Quiero entender y usar el servidor MCP de mi aplicación.
+Luego enséñame cómo cambiar de modelo o de proveedor sin tocar el código (LLM_BASE_URL, LLM_MODEL), con tres ejemplos: OpenRouter gratis, Ollama local y un proveedor de pago. Recuérdame que los modelos gratuitos de OpenRouter no son necesariamente de retención cero, que tengo unas 50 peticiones al día (una pregunta con 3 herramientas gasta unas 4), y que con datos reales esta app no se usa.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 05 · El servidor MCP de sus tablas</span><button type="button" class="copiar" data-p="2-P05">Copiar</button></div><pre id="txt2-P05">Quiero entender y usar el servidor MCP de mi aplicación.
 
 1. Explícame en 5 líneas qué es un servidor MCP y para qué me sirve a mí, como farmacéutico.
-2. Muéstrame dónde está configurado (opencode.json o .mcp.json) y en qué fichero está el servidor (api/app/mcp_servidor.py).
+2. Muéstrame dónde está configurado (opencode.json o .mcp.json) y en qué archivo está el servidor (api/app/mcp_servidor.py).
 3. Usa SOLO el MCP «mi_app»: dime qué tablas tengo, qué columnas tiene cada una y cuántas filas.
 4. Hazme 3 consultas útiles sobre mis datos con consultar_sql y explícame cada consulta en una frase.
 5. Comprueba que el MCP es de solo lectura: intenta (con la herramienta, no con psql) un DELETE y enséñame el error.
 
-Después, siguiendo el ciclo de AGENTS.md, añade una herramienta nueva que me sea útil, por ejemplo «resumen_de_la_semana: cuántos registros nuevos hay en cada tabla en los últimos 7 días». Debe aparecer a la vez en el MCP y en el asistente (api/app/herramientas.py) y llevar su prueba.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 06 · Añadir una API gratuita</span><button type="button" class="copiar" data-p="2-P06">Copiar</button></div><pre id="txt2-P06">Mi aplicación ya consulta PubMed, openFDA, ClinicalTrials.gov y RxNorm (api/app/fuentes.py).
+PARA CASA (no en el taller): siguiendo el ciclo de AGENTS.md, añade una herramienta nueva que me sea útil, por ejemplo «resumen_de_la_semana: cuántos registros nuevos hay en cada tabla en los últimos 7 días». Debe aparecer a la vez en el MCP y en el asistente (api/app/herramientas.py) y llevar su prueba.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 06 · Añadir una API gratuita</span><button type="button" class="copiar" data-p="2-P06">Copiar</button></div><pre id="txt2-P06">Mi aplicación ya consulta PubMed, openFDA, ClinicalTrials.gov y RxNorm (api/app/fuentes.py).
 
 Quiero añadir una fuente pública más, siguiendo el ciclo de AGENTS.md: [ELIJA UNA DE LA LISTA].
 
@@ -175,13 +175,11 @@ Reglas:
 - Lee la documentación oficial de la fuente antes de programar y dime qué límites de uso tiene.
 - Añádela en api/app/fuentes.py, como herramienta en api/app/herramientas.py (así la usan el MCP y el asistente) y con una prueba.
 - A estas fuentes sólo se les envían nombres de fármacos o enfermedades, NUNCA datos de un paciente.
-- Al final, pregunta al asistente de la pantalla algo que use la fuente nueva y enséñame la respuesta.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 07 · Su app en el móvil</span><button type="button" class="copiar" data-p="2-P07">Copiar</button></div><pre id="txt2-P07">Quiero usar mi aplicación en el teléfono.
+- Al final, pregunta al asistente de la pantalla algo que use la fuente nueva y enséñame la respuesta.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 07 · Su app en el celular</span><button type="button" class="copiar" data-p="2-P07">Copiar</button></div><pre id="txt2-P07">Quiero usar mi aplicación en el teléfono.
 
-1. Comprueba con el navegador (390 × 844) que todas las pantallas se ven bien en el móvil y arregla lo que se salga, siguiendo el ciclo de AGENTS.md.
-2. Explícame qué es una PWA (aplicación web instalable) y qué hacen web/public/manifest.webmanifest y web/public/sw.js.
-3. Para abrirla en mi teléfono desde este Codespace: dime cómo poner el puerto 5173 en «Público» en la pestaña «Puertos» (o con `gh codespace ports visibility 5173:public`), qué dirección escribo en el móvil y qué riesgo tiene (cualquiera con el enlace la ve: sólo datos inventados). Recuérdame volver a ponerlo en «Privado» al terminar.
-4. Explícame cómo se instala: en Android, menú de Chrome → «Instalar aplicación»; en iPhone, Safari → Compartir → «Añadir a pantalla de inicio».
-5. Cambia el nombre corto y el icono de la app por los de MI aplicación (el icono, un dibujo sencillo en SVG y sus PNG de 192 y 512 px).</pre></div><div class="prompt" ><div class="pt"><span>Prompt 08 · Empiece SU aplicación</span><button type="button" class="copiar" data-p="2-P08">Copiar</button></div><pre id="txt2-P08">Ahora vamos a convertir esta plantilla en MI aplicación. Esta es mi ficha:
+1. Explícame qué es una PWA (aplicación web instalable) y qué hacen web/public/manifest.webmanifest y web/public/sw.js.
+2. Para abrirla en mi teléfono desde este Codespace: dime qué dirección del puerto 5173 copio (pestaña «Puertos»; se queda PRIVADO y el teléfono me pedirá iniciar sesión en GitHub). Sólo si así no abre, como plan B y durante unos minutos, enséñame a ponerlo en «Público» (cualquiera con el enlace la ve) y a volver a «Privado» enseguida.
+3. Explícame cómo se instala: en Android, menú de Chrome → «Instalar aplicación»; en iPhone, Safari → Compartir → «Añadir a pantalla de inicio».</pre></div><div class="prompt" ><div class="pt"><span>Prompt 08 · Empiece SU aplicación</span><button type="button" class="copiar" data-p="2-P08">Copiar</button></div><pre id="txt2-P08">Ahora vamos a convertir esta plantilla en MI aplicación. Esta es mi ficha:
 
 - Nombre de la aplicación: [...]
 - Problema que resuelve en mi trabajo: [...]
@@ -191,14 +189,15 @@ Reglas:
 - Qué debe verse en la primera pantalla: [...]
 
 Trabaja así:
-1. Hazme hasta 5 preguntas si algo de la ficha no está claro. Espera mis respuestas.
-2. Propónme un plan de 3 a 5 issues pequeños, en orden, cada uno con «cómo sabré que está hecho». Espera mi «sí».
+1. Hazme como mucho 3 preguntas si algo de la ficha no está claro. Espera mis respuestas.
+2. Propónme un plan de 3 issues pequeños, en orden, cada uno con «cómo sabré que está hecho». El primero es SIEMPRE: mi primera tabla con formulario, lista, una prueba y unas filas inventadas. Espera mi «sí».
 3. Crea esos issues en GitHub.
-4. Empieza por el primero siguiendo el ciclo de AGENTS.md: rama, prueba, cambio, navegador (ordenador y móvil), PR, Actions en verde, y me preguntas antes del merge.
+4. Implementa HOY sólo el primero, siguiendo el ciclo de AGENTS.md: rama, prueba, cambio, navegador en tamaño computadora (el celular, sólo al final), PR y Actions en verde. Luego PARA: yo reviso el PR en la web y pulso «Squash and merge»; cuando te diga «hecho», vuelve a main y actualiza.
 5. Actualiza el README.md (qué hace mi app, para quién, cómo se arranca) y el título de la pantalla.
-6. Mantén el ejemplo de Cockcroft-Gault sólo si me sirve; si no, propón quitarlo en un issue aparte.
+6. Crea además un issue para cambiar el nombre corto y el icono de la app (versión para celular) por los de mi aplicación.
+7. Mantén el ejemplo de Cockcroft-Gault sólo si me sirve; si no, propón quitarlo en un issue aparte.
 
-Reglas que no cambian: pacientes inventados, claves en .env, cada cifra clínica con su fuente, y el rótulo «No validado para uso clínico».</pre></div><div class="prompt" ><div class="pt"><span>Prompt 09 · Prepare su clase de 10 minutos</span><button type="button" class="copiar" data-p="2-P09">Copiar</button></div><pre id="txt2-P09">Mañana voy a enseñar a un compañero de la SPFC a hacer su primer ciclo issue → pull request con una IA, en 10 minutos.
+Reglas que no cambian: pacientes inventados, claves como secreto de Codespaces (o en un .env no versionado, en local), cada cifra clínica con su fuente, y el rótulo «No validado para uso clínico».</pre></div><div class="prompt" ><div class="pt"><span>Prompt 09 · Prepare su clase de 10 minutos</span><button type="button" class="copiar" data-p="2-P09">Copiar</button></div><pre id="txt2-P09">(Para casa, para preparar su réplica.) Mañana voy a enseñar a un compañero de la SPFC a hacer su primer ciclo issue → pull request con una IA, en 10 minutos.
 
 Prepárame:
 1. Un guion de 10 minutos en 5 pasos, con lo que digo y lo que hace él en cada paso.
@@ -206,7 +205,7 @@ Prepárame:
 3. Una lista de comprobación de 5 puntos para saber si lo ha conseguido solo.
 4. Un cambio pequeño y seguro de ejemplo para su aplicación, que se pueda hacer en esos 10 minutos.
 
-Escríbelo en un fichero docs/ensenar_ciclo_github.md y súbelo con el ciclo de AGENTS.md.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 10 · Instalación en su portátil (módulo local)</span><button type="button" class="copiar" data-p="2-P10">Copiar</button></div><pre id="txt2-P10">Quiero trabajar con mi aplicación en MI portátil, sin Codespaces. Mi sistema es [Windows 11 / Windows 10 / macOS] y tengo [8 / 16 / 32] GB de RAM.
+Escríbelo en un archivo docs/ensenar_ciclo_github.md y súbelo con el ciclo de AGENTS.md.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 10 · Instalación en su laptop (módulo local)</span><button type="button" class="copiar" data-p="2-P10">Copiar</button></div><pre id="txt2-P10">Quiero trabajar con mi aplicación en MI laptop, sin Codespaces. Mi sistema es [Windows 11 / Windows 10 / macOS] y tengo [8 / 16 / 32] GB de RAM.
 
 Antes de instalar nada:
 1. Comprueba mi equipo (sistema, RAM libre, espacio en disco, si la virtualización está activada) y dime si cumple: Docker Desktop pide 8 GB de RAM y, en Windows, WSL 2. Si no cumple, dímelo claramente y recomiéndame seguir con Codespaces.
@@ -221,16 +220,17 @@ Si cumple, guíame paso a paso, comprobando cada paso antes del siguiente:
 
 Si en algún paso algo falla dos veces, para y explícame qué pasa.</pre></div><div class="prompt" ><div class="pt"><span>Prompt 11 · Crear el repositorio desde la terminal (ruta local)</span><button type="button" class="copiar" data-p="2-P11">Copiar</button></div><pre id="txt2-P11">(Sólo para la ruta local, si NO creó su repositorio con el botón «Use this template».)
 
-Crea mi repositorio PRIVADO en mi cuenta de GitHub a partir de la plantilla del taller y tráelo a mi portátil:
+Crea mi repositorio PRIVADO en mi cuenta de GitHub a partir de la plantilla del taller y tráelo a mi laptop:
 `gh repo create MI_APLICACION --template spfc-apps/plantilla-app-spfc --private --clone`
-Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y con guiones, por ejemplo «registro-intervenciones»). Después entra en la carpeta, copia .env.example a .env, arranca con `docker compose up -d` y crea el primer issue «Bienvenida: mi aplicación arranca».</pre></div><div class="prompt" ><div class="pt"><span>Prompt 12 · Registrar su app en la galería de la SPFC</span><button type="button" class="copiar" data-p="2-P12">Copiar</button></div><pre id="txt2-P12">Quiero registrar mi aplicación en la galería de la Sociedad Peruana de Farmacia Clínica (repositorio spfc-apps/galeria-apps), siguiendo el ciclo issue → rama → pull request.
+Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y con guiones, por ejemplo «registro-intervenciones»). Después entra en la carpeta, copia .env.example a .env, arranca con `docker compose up -d` y crea el primer issue «Bienvenida: mi aplicación arranca».</pre></div><div class="prompt" ><div class="pt"><span>Prompt 12 · Registrar su app en la galería de la SPFC</span><button type="button" class="copiar" data-p="2-P12">Copiar</button></div><pre id="txt2-P12">(Alternativa a la vía web del bloque 9, para hacerla en casa.) Quiero registrar mi aplicación en la galería de la Sociedad Peruana de Farmacia Clínica (repositorio spfc-apps/galeria-apps), siguiendo el ciclo issue → rama → pull request.
 
+0. El token de Codespaces no puede crear repositorios: primero inicio sesión yo con `env -u GH_TOKEN -u GITHUB_TOKEN gh auth login --web` (los botones los pulso yo).
 1. Haz un fork de spfc-apps/galeria-apps en mi cuenta y clónalo en una carpeta aparte (no dentro de mi aplicación): `gh repo fork spfc-apps/galeria-apps --clone`.
 2. Lee su README y su plantilla de ficha (apps/_plantilla.md).
 3. Crea mi ficha en apps/MI_USUARIO-MI_APLICACION.md con: nombre, problema que resuelve, para quién, qué tablas tiene, qué fuentes públicas usa, enlace a mi repositorio, estado («empezada», «en pruebas», «en uso docente») y mi nombre como autor. Pregúntame lo que no sepas. Nada de datos de pacientes.
 4. Abre el pull request contra spfc-apps/galeria-apps con el título «Nueva app: [nombre]» y dame el enlace.
 
-Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el código. Si quiero compartir el código, puedo hacerlo público (sólo si no tiene ningún dato real ni ninguna clave) o invitar a los compañeros como colaboradores.</pre></div></section><section id="1-programa-de-la-jornada"><h2>1. Programa de la jornada</h2><table>
+Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el código. Si quiero compartir el código, puedo hacerlo público (sólo si no tiene ningún dato real ni ninguna clave) o invitar a los compañeros como colaboradores.</pre></div></section><section id="programa-de-la-jornada"><h2>1. Programa de la jornada</h2><table>
 <thead>
 <tr>
 <th>Hora</th>
@@ -242,7 +242,7 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <tr>
 <td>08:30–09:00</td>
 <td><strong>0 · Llegada y comprobación</strong></td>
-<td>Los 6 con GitHub abierto en portátil y móvil, red y ficha de su idea</td>
+<td>Los 6 con GitHub abierto en laptop y celular, red y ficha de su idea</td>
 </tr>
 <tr>
 <td>09:00–09:30</td>
@@ -281,7 +281,7 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 </tr>
 <tr>
 <td>14:00–14:20</td>
-<td><strong>6 · Su app en el móvil</strong></td>
+<td><strong>6 · Su app en el celular</strong></td>
 <td>El icono de la app en la pantalla de inicio del teléfono</td>
 </tr>
 <tr>
@@ -340,37 +340,32 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <li><strong>Roles.</strong> Ximo conduce y proyecta. David y Anna circulan y desbloquean (un docente por cada 3 asistentes). Anna, analista de datos, lleva la evaluación: rúbricas, encuesta e indicadores de seguimiento.</li>
 <li><strong>Parejas fijas</strong> desde el bloque 0.</li>
 <li><strong>Manos atrás.</strong> El docente no toca el teclado del alumno salvo un bloqueo técnico de más de 5 minutos.</li>
-<li><strong>Semáforo.</strong> Tarjeta verde o roja sobre la tapa del portátil: roja significa «estoy bloqueado».</li>
-<li><strong>Protocolo de desbloqueo.</strong> 1) Leer el error en voz alta. 2) Pedir a la IA que lo explique en español y proponga una solución. 3) Volver al último paso que funcionó. 4) Si no se resuelve: 3 minutos solo, luego con la pareja, luego el docente. A los 10 minutos se pasa al Codespace o al portátil de reserva y se sigue.</li>
+<li><strong>Semáforo.</strong> Tarjeta verde o roja sobre la tapa de la laptop: roja significa «estoy bloqueado».</li>
+<li><strong>Protocolo de desbloqueo.</strong> 1) Leer el error en voz alta. 2) Pedir a la IA que lo explique en español y proponga una solución. 3) Volver al último paso que funcionó. 4) Si no se resuelve: 3 minutos solo, luego con la pareja, luego el docente. A los 10 minutos se pasa al Codespace o a la laptop de reserva y se sigue.</li>
 <li><strong>Fusiona el humano.</strong> La IA abre el pull request; usted revisa los cambios en la web y pulsa el botón. Es la supervisión humana hecha gesto.</li>
-</ul></section><section id="2-que-necesita-y-cuanto-cuesta"><h2>2. Qué necesita y cuánto cuesta</h2><h3>Tres rutas según su portátil</h3>
+</ul></section><section id="que-necesita-y-cuanto-cuesta"><h2>2. Qué necesita y cuánto cuesta</h2><h3>Tres rutas según su laptop</h3>
 <table>
 <thead>
 <tr>
-<th>Su portátil</th>
+<th>Cuándo</th>
 <th>Ruta</th>
 <th>Qué instala</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Cualquiera, también 4 GB o Chromebook</td>
-<td><strong>Codespaces</strong> (la del taller, para todos)</td>
+<td><strong>El día del taller, todos</strong> (cualquier laptop, también de 4 GB o Chromebook)</td>
+<td><strong>Codespaces</strong>: la app y la IA de terminal viven en una computadora de GitHub que se abre en el navegador</td>
 <td>Nada: sólo Chrome o Edge</td>
 </tr>
 <tr>
-<td>8 GB de RAM</td>
-<td>Codespaces para la app; si quiere, la IA de terminal instalada en el portátil</td>
-<td>OpenCode (opcional)</td>
-</tr>
-<tr>
-<td>16 GB o más, Windows 10/11 actualizado o Mac</td>
-<td><strong>Local</strong> (módulo de extensión, después del taller)</td>
+<td><strong>Después, quien quiera</strong> (16 GB de RAM o más; con 8 GB funciona, pero justo)</td>
+<td><strong>Local</strong>, con Docker Desktop (módulo de extensión)</td>
 <td>Docker Desktop, Git, GitHub CLI y la IA de terminal</td>
 </tr>
 </tbody>
 </table>
-<p>Docker Desktop pide oficialmente 8 GB de RAM y, en Windows, WSL 2 con la virtualización activada. Con 8 GB funciona pero va justo; con 4 GB no es viable. Por eso <strong>el día del taller todos trabajan en GitHub Codespaces</strong>: un ordenador en la nube de GitHub (2 núcleos, 8 GB de RAM) que se abre en el navegador, gratis hasta unas <strong>60 horas al mes</strong> con una cuenta personal y <strong>sin pedir tarjeta</strong>. Al pasar 30 minutos sin uso se detiene solo; se borra tras 30 días sin abrirlo.</p>
+<p>Docker Desktop pide oficialmente 8 GB de RAM y, en Windows, WSL 2 con la virtualización activada. Con 8 GB funciona pero va justo; con 4 GB no es viable. Por eso <strong>el día del taller todos trabajan en GitHub Codespaces</strong>: una computadora en la nube de GitHub (2 núcleos, 8 GB de RAM) que se abre en el navegador, gratis hasta unas <strong>60 horas al mes</strong> con una cuenta personal y <strong>sin pedir tarjeta</strong>. Al pasar 30 minutos sin uso se detiene solo; se borra tras 30 días sin abrirlo.</p>
 <h3>Tres niveles de coste (precios de diciembre de 2026; cambian cada mes)</h3>
 <table>
 <thead>
@@ -383,7 +378,7 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <tbody>
 <tr>
 <td><strong>0 USD</strong></td>
-<td>Codespaces gratis + OpenCode con los modelos gratuitos <strong>de retención cero</strong> de la lista del día + OpenRouter gratis (50 peticiones al día) para el asistente de la app. Reserva: GitHub Copilot CLI Free</td>
+<td>Codespaces gratis + OpenCode con los modelos gratuitos <strong>de retención cero</strong> de la lista del día + OpenRouter gratis (50 peticiones al día; <strong>ojo: sus modelos gratuitos no son necesariamente de retención cero</strong>, ver la lista del día) para el asistente de la app. Reserva: GitHub Copilot CLI Free</td>
 <td>Todos el día del taller</td>
 </tr>
 <tr>
@@ -401,23 +396,24 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <ul>
 <li>Los modelos gratuitos <strong>rotan</strong> y varios <strong>guardan o usan lo que se les envía para entrenar</strong>. Los docentes publican la lista autorizada del día (un modelo principal y uno de reserva) tras comprobarla la semana del taller.</li>
 <li>Antes de pagar nada, compruebe que su tarjeta peruana pasa el pago. No active planes de pago hasta después del taller.</li>
-<li>Con datos de pacientes reales <strong>no se usa ningún modelo gratuito</strong>: hace falta un contrato de la institución.</li>
-</ul></section><section id="3-bloque-0-llegada-y-comprobacion-08-30-"><h2>3. Bloque 0 · Llegada y comprobación (08:30–09:00)</h2><p><strong>Objetivo.</strong> Que los 6 tengan GitHub abierto en el portátil y en el móvil, red y su ficha a mano.</p>
-<p><strong>Qué hace usted.</strong> Se conecta a la red, inicia sesión en GitHub en el portátil y en el móvil, y abre su ficha de la idea.</p>
+<li><strong>Con datos reales no se usa esta app.</strong> Harían falta contrato con el proveedor del modelo, base legal según la Ley 29733, aprobación de la institución y evaluación regulatoria.</li>
+</ul></section><section id="bloque-0"><h2>3. Bloque 0 · Llegada y comprobación (08:30–09:00)</h2><p><strong>Objetivo.</strong> Que los 6 tengan GitHub abierto en la laptop y en el celular, red y su ficha a mano.</p>
+<p><strong>Qué hace usted.</strong> Se conecta a la red, inicia sesión en GitHub en la laptop y en el celular, y abre su ficha de la idea.</p>
 <p><strong>Producto verificable.</strong> La lista de comprobación del docente con 6 «ok».</p>
+<p><strong>Quien llegue sin la preparación hecha</strong> trabaja con su pareja, en la laptop del compañero, hasta las 10:15; en la pausa crea y verifica su cuenta con Anna. Nunca se comparten cuentas.</p>
 <p><strong>Si algo falla</strong></p>
 <ul>
 <li>No tiene el segundo factor de GitHub → códigos de recuperación (se pidieron en la preparación previa).</li>
 <li>La red del local no deja pasar → routers 4G de los docentes.</li>
 <li>Navegador antiguo → Chrome o Edge actualizados.</li>
-<li>Portátil institucional con restricciones → portátil de reserva.</li>
-</ul></section><section id="4-bloque-1-por-que-y-reglas-de-oro-09-00"><h2>4. Bloque 1 · Por qué y reglas de oro (09:00–09:30)</h2><p><strong>Objetivo.</strong> Saber qué se puede y qué no se puede hacer, y decirlo con sus palabras.</p>
+<li>Laptop institucional con restricciones → laptop de reserva.</li>
+</ul></section><section id="bloque-1"><h2>4. Bloque 1 · Por qué y reglas de oro (09:00–09:30)</h2><p><strong>Objetivo.</strong> Saber qué se puede y qué no se puede hacer, y decirlo con sus palabras.</p>
 <p><strong>Contenido</strong></p>
 <ol>
-<li><strong>Demostración del punto de llegada</strong> (10 min): una app terminada en el móvil, con el asistente consultando sus tablas y PubMed.</li>
+<li><strong>Demostración del punto de llegada</strong> (10 min): una app terminada en el celular, con el asistente consultando sus tablas y PubMed.</li>
 <li><strong>Las reglas de oro</strong> (15 min):
    - <strong>Sólo pacientes inventados.</strong> Los datos de salud son <em>datos sensibles</em> según la Ley 29733 y su reglamento (DS 016-2024-JUS). Ni siquiera «anonimizados a mano».
-   - <strong>Todo lo que lee la IA viaja a su proveedor</strong>: lo que escribe, los ficheros que abre y lo que devuelven sus tablas a través del MCP.
+   - <strong>Todo lo que lee la IA viaja a su proveedor</strong>: lo que escribe, los archivos que abre y lo que devuelven sus tablas a través del MCP.
    - <strong>Las claves nunca van al repositorio</strong> ni a la conversación.
    - <strong>Herramienta docente, no clínica.</strong> La Ley 29459 incluye el software en la definición de dispositivo médico, y el reglamento de la Ley 31814 (DS 115-2025-PCM) exige supervisión humana en las decisiones de salud.
    - <strong>Cada comando se aprueba uno a uno, leyéndolo.</strong></li>
@@ -429,7 +425,7 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <li>«¿Y si lo anonimizo?» → Tampoco: ni anonimizado a mano.</li>
 <li>«¿Puedo usarla mañana en mi hospital?» → No para decidir sobre pacientes: antes hacen falta validación, el visto bueno de la institución y una evaluación regulatoria.</li>
 <li>«¿Y en Excel con datos reales?» → El problema no es la herramienta, sino enviar los datos a un tercero.</li>
-</ul></section><section id="5-bloque-2-su-entorno-09-30-10-15"><h2>5. Bloque 2 · Su entorno (09:30–10:15)</h2><p><strong>Objetivo.</strong> Un repositorio privado de práctica creado desde la plantilla, con el Codespace abierto y la IA de terminal respondiendo en español con un modelo autorizado.</p>
+</ul></section><section id="bloque-2"><h2>5. Bloque 2 · Su entorno (09:30–10:15)</h2><p><strong>Objetivo.</strong> Un repositorio privado de práctica creado desde la plantilla, con el Codespace abierto y la IA de terminal respondiendo en español con un modelo autorizado.</p>
 <p><strong>Paso a paso</strong></p>
 <ol>
 <li>Abra <strong>github.com/spfc-apps/plantilla-app-spfc</strong> y pulse <strong>Use this template → Create a new repository</strong>.</li>
@@ -449,9 +445,9 @@ Estamos en un GitHub Codespace de MI repositorio privado, creado desde la planti
 2. Comprueba que la aplicación está arrancada: `docker compose ps`. Si no lo está, arráncala con `docker compose up -d` y espera a que los tres servicios estén «healthy».
 3. Comprueba la API con `curl -s http://localhost:8000/api/salud` y pasa las pruebas: `docker compose exec -T api pytest -q` y `docker compose exec -T web npm test`.
 4. Dime cómo abro la pantalla (pestaña «Puertos», puerto 5173) y qué debería ver.
-5. Comprueba que GitHub CLI funciona en este repositorio con `gh repo view` y crea el primer issue: título «Bienvenida: mi aplicación arranca», con el resultado de las pruebas en el cuerpo.
+5. Comprueba que GitHub CLI funciona en este repositorio con `gh repo view` y crea el primer issue: título «Bienvenida: mi aplicación arranca», con el resultado de las pruebas en el cuerpo. (Lo cerrará el primer pull request del bloque 3, con «Closes #1».)
 
-No cambies ningún fichero todavía. Al terminar, dime en 3 líneas qué ha funcionado y qué no.</pre></div>
+No cambies ningún archivo todavía. Al terminar, dime en 3 líneas qué ha funcionado y qué no.</pre></div>
 
 <p><strong>Producto verificable.</strong> El repositorio muestra el candado de privado, la IA ha explicado el repositorio en español y usted ha rechazado un comando.</p>
 <p><strong>Si algo falla</strong></p>
@@ -461,7 +457,7 @@ No cambies ningún fichero todavía. Al terminar, dime en 3 líneas qué ha func
 <li>El modelo autorizado no aparece porque rotó → el de reserva, o GitHub Copilot CLI Free (<code>copilot</code>, inicio de sesión con código de dispositivo).</li>
 <li>La IA responde en inglés → «Responde siempre en español» (ya está en AGENTS.md).</li>
 <li>Aprueba todo sin leer → parar y repasar la regla con el ejemplo del comando rechazado.</li>
-</ul></section><section id="6-bloque-3-el-ciclo-de-github-con-la-ia-"><h2>6. Bloque 3 · El ciclo de GitHub con la IA (10:30–11:30)</h2><p><strong>Objetivo.</strong> Dos ciclos completos hechos por la IA y entendidos por usted:
+</ul></section><section id="bloque-3"><h2>6. Bloque 3 · El ciclo de GitHub con la IA (10:30–11:30)</h2><p><strong>Objetivo.</strong> Dos ciclos completos hechos por la IA y entendidos por usted:
 <strong>issue → rama → cambio + prueba → pull request que cierra el issue → pruebas en verde → merge</strong>.</p>
 <p><strong>Qué es cada cosa</strong></p>
 <ul>
@@ -480,10 +476,10 @@ Hazlo siguiendo EXACTAMENTE el ciclo de AGENTS.md, y avísame en cada paso de lo
 2. Crea la rama desde main.
 3. Escribe primero la prueba y después el cambio.
 4. Pasa las pruebas, comprueba la API y mira la pantalla con el navegador.
-5. Haz el commit en español (Conventional Commits) añadiendo los ficheros por su nombre.
+5. Haz el commit en español (Conventional Commits) añadiendo los archivos por su nombre.
 6. Abre el pull request con «Closes #N» al final.
 7. Espera a que GitHub Actions pase (`gh pr checks --watch`). Si falla, arréglalo en la misma rama.
-8. Antes del merge, PARA y pregúntame. Cuando yo diga «sí», haz el merge (squash) y vuelve a main.
+8. PARA antes del merge: yo reviso el pull request en la web («Files changed») y pulso «Squash and merge». Cuando te diga «hecho», vuelve a main y actualiza (`git switch main &amp;&amp; git pull`).
 
 Al final dame los enlaces del issue y del pull request.</pre></div>
 
@@ -494,27 +490,27 @@ Al final dame los enlaces del issue y del pull request.</pre></div>
 <li><code>gh</code> sin permisos → el token del Codespace sirve para su propio repositorio; si falla: <code>env -u GH_TOKEN -u GITHUB_TOKEN gh auth login --web</code>.</li>
 <li>El PR no cierra el issue → falta «Closes #N» en la descripción.</li>
 <li>Actions en rojo → se aprovecha: la IA lee el registro y lo arregla en la misma rama.</li>
-</ul></section><section id="7-bloque-4-la-ia-mira-la-pantalla-11-30-"><h2>7. Bloque 4 · La IA mira la pantalla (11:30–12:00)</h2><p><strong>Objetivo.</strong> Que la IA abra la app en un navegador, haga clic, cuente lo que ve y deje una prueba de navegador que pasa, en tamaño ordenador y en tamaño móvil.</p>
+</ul></section><section id="bloque-4"><h2>7. Bloque 4 · La IA mira la pantalla (11:30–12:00)</h2><p><strong>Objetivo.</strong> Que la IA abra la app en un navegador, haga clic, cuente lo que ve y deje una prueba de navegador que pasa, en tamaño computadora y en tamaño celular.</p>
 <p><strong>Cómo funciona.</strong> La plantilla trae el servidor MCP «navegador» (Playwright, Chromium sin ventana) y una prueba automática en <code>e2e/</code> que GitHub pasa en cada PR, a 1280 px y a 390 px de ancho.</p>
 <div class="prompt" id="prompt-P03"><div class="pt"><span>Prompt 03 · La IA mira la pantalla</span><button type="button" class="copiar" data-p="P03">Copiar</button></div><pre id="txt-P03">Usa la herramienta de navegador (servidor MCP «navegador») para comprobar mi aplicación como lo haría yo:
 
 1. Abre http://localhost:5173.
 2. Rellena el formulario con un paciente INVENTADO y guárdalo.
 3. Comprueba que aparece en la tabla con el valor correcto y dime el cálculo hecho a mano.
-4. Repite la visita con la pantalla de un móvil (390 × 844) y dime si algo se sale o no se lee.
+4. Repite la visita con la pantalla de un celular (390 × 844) y dime si algo se sale o no se lee.
 5. Haz una captura de cada tamaño y dime dónde las has guardado.
 
 Si encuentras un fallo, NO lo arregles todavía: descríbemelo y propónme un issue.
-Después ejecuta las pruebas de navegador del repositorio: `cd e2e &amp;&amp; npm install &amp;&amp; npx playwright install chromium &amp;&amp; npx playwright test`.</pre></div>
+Las pruebas automáticas de navegador del repositorio (carpeta e2e) las pasa GitHub en cada pull request: enséñame dónde se ven en la pestaña «Actions».</pre></div>
 
-<p><strong>Producto verificable.</strong> Una captura hecha por la IA y una comprobación nueva en la prueba de navegador, fusionada y en verde.</p>
+<p><strong>Producto verificable.</strong> Una captura de cada tamaño (computadora y celular) hecha por la IA, y la prueba de navegador del repositorio en verde en GitHub Actions.</p>
 <p><strong>Si algo falla</strong></p>
 <ul>
 <li>La IA usa la dirección pública del puerto → dentro del Codespace es <code>http://localhost:5173</code>.</li>
 <li>Chromium no arranca por falta de memoria → cerrar lo que no se use.</li>
 <li>El modelo gratuito no interpreta imágenes → que use la «instantánea de accesibilidad» (texto) en vez de la captura.</li>
 <li>La app no estaba arrancada → <code>docker compose up -d</code> y esperar.</li>
-</ul></section><section id="8-bloque-5-un-llm-por-api-el-asistente-c"><h2>8. Bloque 5 · Un LLM por API, el asistente con MCP y las APIs gratuitas (12:00–13:00)</h2><p><strong>Objetivo.</strong> Entender las tres piezas y verlas funcionar en su repositorio.</p>
+</ul></section><section id="bloque-5"><h2>8. Bloque 5 · Un LLM por API, el asistente con MCP y las APIs gratuitas (12:00–13:00)</h2><p><strong>Objetivo.</strong> Entender las tres piezas y verlas funcionar en su repositorio.</p>
 <pre><code>Usted ─► botón IA ─► API de su app ─► modelo (OpenRouter, Ollama…)
                           │                 │ pide herramientas
                           ▼                 ▼
@@ -532,34 +528,36 @@ Su IA de terminal ─► servidor MCP «mi_app» ─┘
 </ol>
 <p><strong>Paso a paso</strong></p>
 <ol>
-<li>Guarde su clave de OpenRouter como <strong>secreto de Codespaces</strong> del repositorio: GitHub → su repositorio → <strong>Settings → Secrets and variables → Codespaces → New repository secret</strong>, nombre <code>LLM_API_KEY</code>. Reinicie el Codespace.</li>
-<li>Pregunte al asistente (botón <strong>IA</strong>): «¿Cuántos pacientes inventados tienen el aclaramiento por debajo de 30?». Mire qué herramientas usó (aparecen bajo la respuesta).</li>
-<li>En OpenCode: «Usa el MCP mi_app y describe mis tablas».</li>
-<li>Una pregunta con API externa: «¿Cuáles son las reacciones adversas más notificadas de vancomycin en FAERS?».</li>
+<li>Guarde su clave de OpenRouter como <strong>secreto personal de Codespaces</strong>: su foto (arriba a la derecha) → <strong>Settings → Codespaces → Secrets → New secret</strong>, nombre <code>LLM_API_KEY</code>, y en «Repository access» elija su repositorio de práctica. Reinicie el Codespace. (Así la clave sirve también para su app: en el bloque 7 sólo tendrá que añadir el repositorio nuevo a ese secreto.)</li>
 </ol>
+<p><strong>Presupuesto del día:</strong> OpenRouter gratis da 50 peticiones al día, y una pregunta que usa 3 herramientas gasta unas 4. Unas 10 preguntas al asistente: úselas bien.
+2. Pregunte al asistente (botón <strong>IA</strong>): «¿Cuántos pacientes inventados tienen el aclaramiento por debajo de 30?». Mire qué herramientas usó (aparecen bajo la respuesta).
+3. En OpenCode: «Usa el MCP mi_app y describe mis tablas».
+4. Una pregunta con API externa: «¿Cuáles son las reacciones adversas más notificadas de vancomycin en FAERS?».</p>
 <div class="prompt" id="prompt-P04"><div class="pt"><span>Prompt 04 · Conectar un LLM por API</span><button type="button" class="copiar" data-p="P04">Copiar</button></div><pre id="txt-P04">Quiero que el asistente de mi aplicación funcione con un modelo de IA por API.
 
 Explícame primero, en 6 líneas, cómo funciona: qué es una API, qué es una clave, por qué la clave va como secreto (o en .env) y nunca en el código ni en esta conversación, y qué datos salen hacia el proveedor.
 
-Después guíame paso a paso (yo haré lo que haya que hacer en la web y escribiré la clave yo mismo):
-1. Crear una cuenta en openrouter.ai y una clave en openrouter.ai/keys (con un tope de gasto de 0 USD si la web lo permite).
-2. Guardar la clave donde corresponde. En Codespaces: GitHub → mi repositorio → Settings → Secrets and variables → Codespaces → New repository secret, con el nombre LLM_API_KEY; después reiniciar el Codespace. En mi portátil: pegarla en el fichero .env, en LLM_API_KEY. NO me pidas la clave ni la escribas tú.
-3. Reiniciar la API: `docker compose up -d api`, y comprobar que la variable llega sin enseñarla: `docker compose exec -T api sh -c &#x27;test -n &quot;$LLM_API_KEY&quot; &amp;&amp; echo &quot;clave cargada&quot; || echo &quot;falta la clave&quot;&#x27;`.
+Después guíame paso a paso (la clave ya la creé en openrouter.ai durante la preparación previa; la escribo yo, NO me la pidas):
+1. Guardarla como secreto personal de Codespaces: mi foto → Settings → Codespaces → Secrets → New secret, nombre LLM_API_KEY, con acceso a este repositorio; después reiniciar el Codespace. (En mi laptop, en cambio, iría en el archivo .env, que nunca se sube.)
+2. Reiniciar la API: `docker compose up -d api`.
+3. Comprobar que la variable llega sin enseñarla: `docker compose exec -T api sh -c &#x27;test -n &quot;$LLM_API_KEY&quot; &amp;&amp; echo &quot;clave cargada&quot; || echo &quot;falta la clave&quot;&#x27;`.
 4. Comprobar `curl -s http://localhost:8000/api/asistente/estado`.
 5. Hacer una pregunta de prueba desde la pantalla (botón «IA», abajo a la derecha): «¿Qué tablas tengo y cuántas filas tiene cada una?».
 
-Luego enséñame cómo cambiar de modelo o de proveedor sin tocar el código (LLM_BASE_URL, LLM_MODEL), con tres ejemplos: OpenRouter gratis, Ollama local y un proveedor de pago. Recuérdame que con datos de pacientes reales no se usa ningún modelo gratuito.</pre></div>
+Luego enséñame cómo cambiar de modelo o de proveedor sin tocar el código (LLM_BASE_URL, LLM_MODEL), con tres ejemplos: OpenRouter gratis, Ollama local y un proveedor de pago. Recuérdame que los modelos gratuitos de OpenRouter no son necesariamente de retención cero, que tengo unas 50 peticiones al día (una pregunta con 3 herramientas gasta unas 4), y que con datos reales esta app no se usa.</pre></div>
 
 <div class="prompt" id="prompt-P05"><div class="pt"><span>Prompt 05 · El servidor MCP de sus tablas</span><button type="button" class="copiar" data-p="P05">Copiar</button></div><pre id="txt-P05">Quiero entender y usar el servidor MCP de mi aplicación.
 
 1. Explícame en 5 líneas qué es un servidor MCP y para qué me sirve a mí, como farmacéutico.
-2. Muéstrame dónde está configurado (opencode.json o .mcp.json) y en qué fichero está el servidor (api/app/mcp_servidor.py).
+2. Muéstrame dónde está configurado (opencode.json o .mcp.json) y en qué archivo está el servidor (api/app/mcp_servidor.py).
 3. Usa SOLO el MCP «mi_app»: dime qué tablas tengo, qué columnas tiene cada una y cuántas filas.
 4. Hazme 3 consultas útiles sobre mis datos con consultar_sql y explícame cada consulta en una frase.
 5. Comprueba que el MCP es de solo lectura: intenta (con la herramienta, no con psql) un DELETE y enséñame el error.
 
-Después, siguiendo el ciclo de AGENTS.md, añade una herramienta nueva que me sea útil, por ejemplo «resumen_de_la_semana: cuántos registros nuevos hay en cada tabla en los últimos 7 días». Debe aparecer a la vez en el MCP y en el asistente (api/app/herramientas.py) y llevar su prueba.</pre></div>
+PARA CASA (no en el taller): siguiendo el ciclo de AGENTS.md, añade una herramienta nueva que me sea útil, por ejemplo «resumen_de_la_semana: cuántos registros nuevos hay en cada tabla en los últimos 7 días». Debe aparecer a la vez en el MCP y en el asistente (api/app/herramientas.py) y llevar su prueba.</pre></div>
 
+<p><strong>Para casa:</strong> añadir una herramienta nueva al MCP (segunda parte del prompt 05) y una fuente pública nueva (prompt 06).</p>
 <p><strong>Fuentes públicas sin clave probadas por los docentes (diciembre de 2026)</strong></p>
 <table>
 <thead>
@@ -638,58 +636,35 @@ Después, siguiendo el ciclo de AGENTS.md, añade una herramienta nueva que me s
 </tbody>
 </table>
 <p><strong>Fuentes peruanas (propuestas por Claude Science; por comprobar desde Lima en el ensayo, porque desde España la web bloquea los accesos automáticos):</strong> la Plataforma Nacional de Datos Abiertos (datosabiertos.gob.pe, con API CKAN) para el MINSA, la SUSALUD, el SIS, EsSalud y la DIGEMID; RENIPRESS (el catálogo de establecimientos de salud); las compras públicas en formato OCDS (precios unitarios reales de medicamentos); el catálogo SISMED y el PNUME. Idea sencilla: una tabla de referencia <code>medicamento_peru</code> cargada desde un CSV oficial y consultable por el MCP, para que el asistente conozca nombres y códigos peruanos. El Observatorio de precios, el registro sanitario y las alertas de la DIGEMID son consultas web sin API documentada: no se automatizan. Los microdatos de personas, aunque sean públicos y anónimos, no se usan en el taller.</p>
-<div class="prompt" id="prompt-P06"><div class="pt"><span>Prompt 06 · Añadir una API gratuita</span><button type="button" class="copiar" data-p="P06">Copiar</button></div><pre id="txt-P06">Mi aplicación ya consulta PubMed, openFDA, ClinicalTrials.gov y RxNorm (api/app/fuentes.py).
-
-Quiero añadir una fuente pública más, siguiendo el ciclo de AGENTS.md: [ELIJA UNA DE LA LISTA].
-
-Fuentes gratuitas y sin clave, comprobadas por los docentes (diciembre de 2026):
-- Europe PMC (artículos con texto completo abierto): www.ebi.ac.uk/europepmc/webservices/rest/search
-- DailyMed (fichas técnicas de EE. UU., NLM): dailymed.nlm.nih.gov/dailymed/services/v2/spls.json
-- MedlinePlus Connect (información para pacientes EN ESPAÑOL): connect.medlineplus.gov/service
-- openFDA retiradas del mercado: api.fda.gov/drug/enforcement.json
-- openFDA desabastecimientos: api.fda.gov/drug/shortages.json
-- RxClass (clase ATC de un fármaco): rxnav.nlm.nih.gov/REST/rxclass/class/byDrugName.json
-- PubChem (propiedades de la molécula): pubchem.ncbi.nlm.nih.gov/rest/pug
-- CIMA de la AEMPS (medicamentos autorizados en España): cima.aemps.es/cima/rest/medicamentos
-- Clinical Tables NLM (CIE-10-CM y LOINC): clinicaltables.nlm.nih.gov/api
-- PERÚ (comprobar primero que responde): Plataforma Nacional de Datos Abiertos (datosabiertos.gob.pe, API CKAN: /api/3/action/package_search?q=...) para catálogos del MINSA, DIGEMID, SISMED, PNUME y RENIPRESS. Si sólo hay CSV, cárgalo en una tabla de referencia (por ejemplo medicamento_peru) que el MCP pueda consultar.
-
-Reglas:
-- Lee la documentación oficial de la fuente antes de programar y dime qué límites de uso tiene.
-- Añádela en api/app/fuentes.py, como herramienta en api/app/herramientas.py (así la usan el MCP y el asistente) y con una prueba.
-- A estas fuentes sólo se les envían nombres de fármacos o enfermedades, NUNCA datos de un paciente.
-- Al final, pregunta al asistente de la pantalla algo que use la fuente nueva y enséñame la respuesta.</pre></div>
-
 <p><strong>Producto verificable.</strong> Bajo una respuesta del asistente se ve al menos una herramienta del MCP y otra de una API externa, y buscar la clave en el repositorio no devuelve nada.</p>
 <p><strong>Si algo falla</strong></p>
 <ul>
-<li>Clave pegada en el código o en un fichero subido → borrarla, <strong>anularla en el proveedor y crear otra</strong>, y guardarla como secreto. No confíe en que GitHub la detecte.</li>
+<li>Clave pegada en el código o en un archivo subido → borrarla, <strong>anularla en el proveedor y crear otra</strong>, y guardarla como secreto. No confíe en que GitHub la detecte.</li>
 <li>El secreto existe pero el Codespace no lo ve → reiniciar el Codespace.</li>
 <li>Error 429 o límite agotado → esperar, modelo de reserva o demostración del docente.</li>
 <li>El modelo no llama a herramientas → elegir de la lista uno que admita herramientas.</li>
 <li>El asistente responde sin herramientas → si no hay herramientas bajo la respuesta, la respuesta no vale.</li>
-</ul></section><section id="9-bloque-6-su-app-en-el-movil-14-00-14-2"><h2>9. Bloque 6 · Su app en el móvil (14:00–14:20)</h2><p><strong>Objetivo.</strong> La app instalada en su teléfono como aplicación (PWA) y usada desde allí.</p>
+</ul></section><section id="bloque-6"><h2>9. Bloque 6 · Su app en el celular (14:00–14:20)</h2><p><strong>Objetivo.</strong> La app instalada en su teléfono como aplicación (PWA) y usada desde allí.</p>
 <p><strong>Paso a paso</strong></p>
-<ol>
-<li>En el Codespace, pestaña <strong>Puertos</strong>, copie la dirección del puerto 5173 (se queda <strong>privado</strong>: pedirá iniciar sesión en GitHub en el móvil).</li>
-<li>Ábrala en el móvil con Chrome (Android) o Safari (iPhone), no desde el navegador de WhatsApp.</li>
-<li>Instálela. <strong>Android</strong>: menú de Chrome → «Instalar aplicación». <strong>iPhone</strong>: Compartir → «Añadir a pantalla de inicio».</li>
-<li>Haga un cálculo y una pregunta al asistente desde el móvil.</li>
+<ol start="0">
+<li>A la vuelta del almuerzo su Codespace estará detenido (se para solo a los 30 minutos sin uso): vuelva a abrirlo y espere a que la app arranque.</li>
+<li>En el Codespace, pestaña <strong>Puertos</strong>, copie la dirección del puerto 5173 (se queda <strong>privado</strong>: pedirá iniciar sesión en GitHub en el celular).</li>
+<li>Ábrala en el celular con Chrome (Android) o Safari (iPhone), no desde el navegador de WhatsApp.</li>
+<li>Instálela. Si en iPhone la app instalada no abre con el puerto privado, úsela desde Safari sin instalarla. <strong>Android</strong>: menú de Chrome → «Instalar aplicación». <strong>iPhone</strong>: Compartir → «Añadir a pantalla de inicio».</li>
+<li>Haga un cálculo y una pregunta al asistente desde el celular.</li>
 </ol>
-<div class="prompt" id="prompt-P07"><div class="pt"><span>Prompt 07 · Su app en el móvil</span><button type="button" class="copiar" data-p="P07">Copiar</button></div><pre id="txt-P07">Quiero usar mi aplicación en el teléfono.
+<div class="prompt" id="prompt-P07"><div class="pt"><span>Prompt 07 · Su app en el celular</span><button type="button" class="copiar" data-p="P07">Copiar</button></div><pre id="txt-P07">Quiero usar mi aplicación en el teléfono.
 
-1. Comprueba con el navegador (390 × 844) que todas las pantallas se ven bien en el móvil y arregla lo que se salga, siguiendo el ciclo de AGENTS.md.
-2. Explícame qué es una PWA (aplicación web instalable) y qué hacen web/public/manifest.webmanifest y web/public/sw.js.
-3. Para abrirla en mi teléfono desde este Codespace: dime cómo poner el puerto 5173 en «Público» en la pestaña «Puertos» (o con `gh codespace ports visibility 5173:public`), qué dirección escribo en el móvil y qué riesgo tiene (cualquiera con el enlace la ve: sólo datos inventados). Recuérdame volver a ponerlo en «Privado» al terminar.
-4. Explícame cómo se instala: en Android, menú de Chrome → «Instalar aplicación»; en iPhone, Safari → Compartir → «Añadir a pantalla de inicio».
-5. Cambia el nombre corto y el icono de la app por los de MI aplicación (el icono, un dibujo sencillo en SVG y sus PNG de 192 y 512 px).</pre></div>
+1. Explícame qué es una PWA (aplicación web instalable) y qué hacen web/public/manifest.webmanifest y web/public/sw.js.
+2. Para abrirla en mi teléfono desde este Codespace: dime qué dirección del puerto 5173 copio (pestaña «Puertos»; se queda PRIVADO y el teléfono me pedirá iniciar sesión en GitHub). Sólo si así no abre, como plan B y durante unos minutos, enséñame a ponerlo en «Público» (cualquiera con el enlace la ve) y a volver a «Privado» enseguida.
+3. Explícame cómo se instala: en Android, menú de Chrome → «Instalar aplicación»; en iPhone, Safari → Compartir → «Añadir a pantalla de inicio».</pre></div>
 
-<p><strong>Importante.</strong> La app del móvil sólo funciona <strong>mientras su Codespace está encendido</strong>. Publicarla de forma permanente en internet queda fuera de esta jornada (ver «Después del taller»).</p>
-<p><strong>Producto verificable.</strong> El icono en la pantalla de inicio y una operación hecha desde el móvil.</p></section><section id="10-bloque-7-empiece-su-aplicacion-14-20-"><h2>10. Bloque 7 · Empiece SU aplicación (14:20–15:45)</h2><p><strong>Objetivo.</strong> Su propia app empezada en un repositorio nuevo: el nombre de su app, su primera tabla con formulario, lista y prueba, un PR fusionado y los siguientes issues escritos.</p>
+<p><strong>Importante.</strong> La app del celular sólo funciona <strong>mientras su Codespace está encendido</strong>. Publicarla de forma permanente en internet queda fuera de esta jornada (ver «Después del taller»).</p>
+<p><strong>Producto verificable.</strong> El icono en la pantalla de inicio y una operación hecha desde el celular.</p></section><section id="bloque-7"><h2>10. Bloque 7 · Empiece SU aplicación (14:20–15:45)</h2><p><strong>Objetivo.</strong> Su propia app empezada en un repositorio nuevo: el nombre de su app, su primera tabla con formulario, lista y prueba, un PR fusionado y los siguientes issues escritos.</p>
 <p><strong>Paso a paso</strong></p>
 <ol>
 <li><strong>Detenga</strong> el Codespace de práctica (sólo un Codespace encendido a la vez).</li>
-<li>Cree un repositorio <strong>nuevo y privado</strong> desde la plantilla con el nombre de su app (por ejemplo <code>registro-intervenciones</code>) y abra su Codespace.</li>
+<li>Cree un repositorio <strong>nuevo y privado</strong> desde la plantilla con el nombre de su app (por ejemplo <code>registro-intervenciones</code>). <strong>Antes de abrir su Codespace</strong>, añada ese repositorio a su secreto <code>LLM_API_KEY</code> (Settings → Codespaces → Secrets → editar → Repository access). Después abra el Codespace.</li>
 <li>Con su ficha, pegue el prompt «Empiece su aplicación».</li>
 <li>Revise el plan, diga «sí», deje que cree los issues e implemente el primero.</li>
 <li>Revise el PR en la web y <strong>fusiónelo usted</strong>.</li>
@@ -707,14 +682,15 @@ Reglas:
 - Qué debe verse en la primera pantalla: [...]
 
 Trabaja así:
-1. Hazme hasta 5 preguntas si algo de la ficha no está claro. Espera mis respuestas.
-2. Propónme un plan de 3 a 5 issues pequeños, en orden, cada uno con «cómo sabré que está hecho». Espera mi «sí».
+1. Hazme como mucho 3 preguntas si algo de la ficha no está claro. Espera mis respuestas.
+2. Propónme un plan de 3 issues pequeños, en orden, cada uno con «cómo sabré que está hecho». El primero es SIEMPRE: mi primera tabla con formulario, lista, una prueba y unas filas inventadas. Espera mi «sí».
 3. Crea esos issues en GitHub.
-4. Empieza por el primero siguiendo el ciclo de AGENTS.md: rama, prueba, cambio, navegador (ordenador y móvil), PR, Actions en verde, y me preguntas antes del merge.
+4. Implementa HOY sólo el primero, siguiendo el ciclo de AGENTS.md: rama, prueba, cambio, navegador en tamaño computadora (el celular, sólo al final), PR y Actions en verde. Luego PARA: yo reviso el PR en la web y pulso «Squash and merge»; cuando te diga «hecho», vuelve a main y actualiza.
 5. Actualiza el README.md (qué hace mi app, para quién, cómo se arranca) y el título de la pantalla.
-6. Mantén el ejemplo de Cockcroft-Gault sólo si me sirve; si no, propón quitarlo en un issue aparte.
+6. Crea además un issue para cambiar el nombre corto y el icono de la app (versión para celular) por los de mi aplicación.
+7. Mantén el ejemplo de Cockcroft-Gault sólo si me sirve; si no, propón quitarlo en un issue aparte.
 
-Reglas que no cambian: pacientes inventados, claves en .env, cada cifra clínica con su fuente, y el rótulo «No validado para uso clínico».</pre></div>
+Reglas que no cambian: pacientes inventados, claves como secreto de Codespaces (o en un .env no versionado, en local), cada cifra clínica con su fuente, y el rótulo «No validado para uso clínico».</pre></div>
 
 <p><strong>Producto verificable.</strong> Repositorio con el nombre de su app, 2-3 issues bien redactados, 1 PR fusionado con Actions en verde, y la tabla nueva visible en la app y consultable por el asistente.</p>
 <p><strong>Si algo falla</strong></p>
@@ -723,7 +699,7 @@ Reglas que no cambian: pacientes inventados, claves en .env, cada cifra clínica
 <li>La IA reescribe la plantilla o borra el ejemplo → cambios mínimos, en módulos nuevos.</li>
 <li>La tabla nueva no aparece → las tablas se crean en <code>api/app/db.py</code> con <code>CREATE TABLE IF NOT EXISTS</code>; una columna nueva, con <code>ALTER TABLE … ADD COLUMN IF NOT EXISTS</code>, y reiniciar la API.</li>
 <li>Datos de ejemplo con nombres reconocibles → nombres claramente inventados.</li>
-</ul></section><section id="11-bloque-8-ensenar-a-otros-16-00-16-45"><h2>11. Bloque 8 · Enseñar a otros (16:00–16:45)</h2><p><strong>Objetivo.</strong> Guiar a su pareja en un ciclo completo <strong>sin tocar su teclado</strong>.</p>
+</ul></section><section id="bloque-8"><h2>11. Bloque 8 · Enseñar a otros (16:00–16:45)</h2><p><strong>Objetivo.</strong> Guiar a su pareja en un ciclo completo <strong>sin tocar su teclado</strong>.</p>
 <p><strong>Guion de 10 minutos del formador</strong></p>
 <ol>
 <li>Diga el objetivo: «En 10 minutos vas a…».</li>
@@ -735,7 +711,7 @@ Reglas que no cambian: pacientes inventados, claves en .env, cada cifra clínica
 <li>Recuerde la regla de datos y secretos.</li>
 </ol>
 <p>Dos rondas de 12 minutos (10 enseñando y 2 de comentarios) y 15 minutos de puesta en común. Los docentes observan con la rúbrica de enseñanza; Anna consolida las puntuaciones.</p>
-<div class="prompt" id="prompt-P09"><div class="pt"><span>Prompt 09 · Prepare su clase de 10 minutos</span><button type="button" class="copiar" data-p="P09">Copiar</button></div><pre id="txt-P09">Mañana voy a enseñar a un compañero de la SPFC a hacer su primer ciclo issue → pull request con una IA, en 10 minutos.
+<div class="prompt" id="prompt-P09"><div class="pt"><span>Prompt 09 · Prepare su clase de 10 minutos</span><button type="button" class="copiar" data-p="P09">Copiar</button></div><pre id="txt-P09">(Para casa, para preparar su réplica.) Mañana voy a enseñar a un compañero de la SPFC a hacer su primer ciclo issue → pull request con una IA, en 10 minutos.
 
 Prepárame:
 1. Un guion de 10 minutos en 5 pasos, con lo que digo y lo que hace él en cada paso.
@@ -743,13 +719,16 @@ Prepárame:
 3. Una lista de comprobación de 5 puntos para saber si lo ha conseguido solo.
 4. Un cambio pequeño y seguro de ejemplo para su aplicación, que se pueda hacer en esos 10 minutos.
 
-Escríbelo en un fichero docs/ensenar_ciclo_github.md y súbelo con el ciclo de AGENTS.md.</pre></div>
+Escríbelo en un archivo docs/ensenar_ciclo_github.md y súbelo con el ciclo de AGENTS.md.</pre></div>
 
-<p><strong>Producto verificable.</strong> Un PR más fusionado en cada repositorio y la rúbrica de enseñanza rellena.</p></section><section id="12-bloque-9-galeria-cierre-y-plan-de-rep"><h2>12. Bloque 9 · Galería, cierre y plan de réplica (16:45–17:15)</h2><ul>
-<li><strong>Registre su aplicación en la galería</strong> de la SPFC con un último pull request (repaso del ciclo):</li>
+<p>El formador enseña en la laptop de su pareja y en el repositorio de la app de su pareja.</p>
+<p><strong>Producto verificable.</strong> Un PR más fusionado en cada repositorio y la rúbrica de enseñanza rellena. El prompt 09 (preparar la clase de réplica) es para casa.</p></section><section id="bloque-9"><h2>12. Bloque 9 · Galería, cierre y plan de réplica (16:45–17:15)</h2><ul>
+<li><strong>Registre su aplicación en la galería</strong> de la SPFC con un último pull request, desde la web (2 minutos): en <strong>github.com/spfc-apps/galeria-apps</strong>, entre en la carpeta <code>apps</code>, pulse <strong>Add file → Create new file</strong>, nombre <code>su-usuario-su-app.md</code>, copie dentro la plantilla de <code>apps/_plantilla.md</code> y rellénela, y pulse <strong>Propose changes → Create pull request</strong>. GitHub crea solo la copia (<em>fork</em>) y el pull request. Con su permiso, la galería muestra su nombre como autor.</li>
+<li>Alternativa desde la terminal (en casa):</li>
 </ul>
-<div class="prompt" id="prompt-P12"><div class="pt"><span>Prompt 12 · Registrar su app en la galería de la SPFC</span><button type="button" class="copiar" data-p="P12">Copiar</button></div><pre id="txt-P12">Quiero registrar mi aplicación en la galería de la Sociedad Peruana de Farmacia Clínica (repositorio spfc-apps/galeria-apps), siguiendo el ciclo issue → rama → pull request.
+<div class="prompt" id="prompt-P12"><div class="pt"><span>Prompt 12 · Registrar su app en la galería de la SPFC</span><button type="button" class="copiar" data-p="P12">Copiar</button></div><pre id="txt-P12">(Alternativa a la vía web del bloque 9, para hacerla en casa.) Quiero registrar mi aplicación en la galería de la Sociedad Peruana de Farmacia Clínica (repositorio spfc-apps/galeria-apps), siguiendo el ciclo issue → rama → pull request.
 
+0. El token de Codespaces no puede crear repositorios: primero inicio sesión yo con `env -u GH_TOKEN -u GITHUB_TOKEN gh auth login --web` (los botones los pulso yo).
 1. Haz un fork de spfc-apps/galeria-apps en mi cuenta y clónalo en una carpeta aparte (no dentro de mi aplicación): `gh repo fork spfc-apps/galeria-apps --clone`.
 2. Lee su README y su plantilla de ficha (apps/_plantilla.md).
 3. Crea mi ficha en apps/MI_USUARIO-MI_APLICACION.md con: nombre, problema que resuelve, para quién, qué tablas tiene, qué fuentes públicas usa, enlace a mi repositorio, estado («empezada», «en pruebas», «en uso docente») y mi nombre como autor. Pregúntame lo que no sepas. Nada de datos de pacientes.
@@ -759,10 +738,10 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 
 <ul>
 <li>Escriba su <strong>plan de réplica</strong>: a quién, cuándo (en los próximos 30 días), en qué ruta y con qué app de ejemplo.</li>
-<li><strong>Detenga su Codespace y BORRE el de práctica</strong> (el Codespace, no el repositorio): cada Codespace ocupa unos 6,5 GB y la cuota gratuita de almacenamiento es de 15 GB al mes. El repositorio de práctica se conserva y puede volver a abrir un Codespace cuando quiera.</li>
+<li><strong>Detenga el Codespace de su app y BORRE los demás</strong> (el de la preparación previa y el de práctica; los repositorios se quedan): cada Codespace ocupa unos 6,5 GB, también detenido, y la cuota gratuita de almacenamiento es de 15 GB al mes.</li>
 <li>Compruebe que su clave no está en ningún sitio visible.</li>
 <li>Recoja el kit para llevar a casa y rellene la encuesta.</li>
-</ul></section><section id="13-antes-del-taller"><h2>13. Antes del taller</h2><h3>Ficha de la idea de su aplicación (se envía 7 días antes)</h3>
+</ul></section><section id="antes-del-taller"><h2>13. Antes del taller</h2><h3>Ficha de la idea de su aplicación (se envía 7 días antes)</h3>
 <p>Se envía como formulario en <strong>github.com/spfc-apps/galeria-apps → Issues → New issue → «Ficha de la idea de mi aplicación»</strong>. Los docentes le contestan en el mismo issue.</p>
 <ol>
 <li><strong>El problema.</strong> ¿Qué problema de su trabajo quiere resolver y a quién afecta? En una frase.</li>
@@ -776,25 +755,25 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <h3>Preparación previa (con verificación 7 días antes)</h3>
 <ul>
 <li>[ ] Cuenta personal de GitHub (no institucional ni compartida), con verificación en dos pasos y los códigos de recuperación guardados. Enviar el nombre de usuario a los docentes.</li>
-<li>[ ] Sesión de GitHub iniciada también en el navegador del móvil.</li>
+<li>[ ] Sesión de GitHub iniciada también en el navegador del celular.</li>
 <li>[ ] Haber abierto una vez un Codespace del repositorio de prueba, comprobar que arranca y detenerlo.</li>
 <li>[ ] Cuenta en OpenRouter y clave creada, guardada en una nota privada o un gestor de contraseñas. No enviarla a nadie, ni a los docentes ni por WhatsApp.</li>
-<li>[ ] Chrome o Edge actualizado en el portátil; Chrome (Android) o Safari (iPhone) en el móvil.</li>
-<li>[ ] Prueba de conexión: abrir el Codespace con la wifi habitual y con los datos del móvil.</li>
+<li>[ ] Chrome o Edge actualizado en la laptop; Chrome (Android) o Safari (iPhone) en el celular.</li>
+<li>[ ] Prueba de conexión: abrir el Codespace con la wifi habitual y con los datos del celular.</li>
 <li>[ ] Ver el vídeo de 15 minutos («repositorio, issue y pull request») y leer la tarjeta de reglas de oro.</li>
 <li>[ ] Ficha de la idea enviada.</li>
 <li>[ ] Opcional: elegir nivel de coste y comprobar que su tarjeta pasa el pago, sin activar nada hasta después del taller.</li>
-<li>[ ] Portátil y móvil cargados, con sus cargadores.</li>
+<li>[ ] Laptop y celular cargados, con sus cargadores.</li>
 </ul>
 <h3>Preparación de los docentes</h3>
 <ul>
 <li>[ ] Plantilla congelada en una versión etiquetada y tiempo de creación del Codespace medido.</li>
-<li>[ ] Ensayo completo 2 semanas antes con datos móviles y una red parecida a la de Lima; repetición 48 h antes con la lista de modelos de retención cero del día (<code>opencode models</code>) y Copilot CLI Free de reserva.</li>
+<li>[ ] Ensayo completo 2 semanas antes con datos celulares y una red parecida a la de Lima; repetición 48 h antes con la lista de modelos de retención cero del día (<code>opencode models</code>) y Copilot CLI Free de reserva.</li>
 <li>[ ] Lista autorizada de modelos impresa: principal y reserva para OpenCode y para el asistente (que admita herramientas).</li>
-<li>[ ] Dos routers 4G de operadores distintos, dos portátiles de reserva y una cuenta de demostración de pago para proyectar.</li>
+<li>[ ] Dos routers 4G de operadores distintos, dos laptops de reserva y una cuenta de demostración de pago para proyectar.</li>
 <li>[ ] Vídeos de cada bloque grabados por si falla la conexión.</li>
 <li>[ ] Tarjetas de reglas, rúbricas y fichas impresas.</li>
-</ul></section><section id="14-banco-de-12-ideas-de-aplicaciones"><h2>14. Banco de 12 ideas de aplicaciones</h2><p>Todas caben en la plantilla, llevan sólo datos inventados y el rótulo de herramienta docente.</p>
+</ul></section><section id="banco-de-12-ideas-de-aplicacione"><h2>14. Banco de 12 ideas de aplicaciones</h2><p>Todas caben en la plantilla, llevan sólo datos inventados y el rótulo de herramienta docente.</p>
 <table>
 <thead>
 <tr>
@@ -809,35 +788,35 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <tr>
 <td>1</td>
 <td>Registro de intervenciones farmacéuticas (PRM y RNM)</td>
-<td><code>intervencion</code>: fecha, servicio, paciente inventado, medicamento, tipo de PRM, intervención, aceptada</td>
+<td><code>intervencion</code>: fecha, servicio, paciente_ficticio, medicamento, tipo de PRM, intervención, aceptada</td>
 <td>Formulario y lista con filtro por servicio</td>
 <td>— (asistente: % de aceptación por servicio)</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Sospechas de reacciones adversas</td>
-<td><code>sospecha_ram</code>: fecha, edad, sexo, medicamento, reacción, gravedad, desenlace, notificada</td>
+<td><code>sospecha_ram</code>: fecha, paciente_ficticio, edad, sexo, medicamento, reacción, gravedad, desenlace, notificada</td>
 <td>Formulario con los campos mínimos</td>
 <td>FAERS</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Conciliación al ingreso y al alta</td>
-<td><code>linea_conciliacion</code>: medicamento en casa, en hospital, discrepancia, justificada, resuelta</td>
+<td><code>linea_conciliacion</code>: paciente_ficticio, medicamento en casa, en hospital, discrepancia, justificada, resuelta</td>
 <td>Lista con marca de discrepancia no justificada</td>
 <td>RxNorm</td>
 </tr>
 <tr>
 <td>4</td>
 <td>PROA: antimicrobianos restringidos</td>
-<td><code>prescripcion_atb</code>: servicio, antibiótico, inicio, fin, indicación, validado</td>
+<td><code>prescripcion_atb</code>: paciente_ficticio, servicio, antibiótico, inicio, fin, indicación, validado</td>
 <td>Días de tratamiento por antibiótico</td>
 <td>RxClass (ATC)</td>
 </tr>
 <tr>
 <td>5</td>
 <td>Seguimiento del tratamiento de la tuberculosis</td>
-<td><code>dosis_observada</code>: fecha, fase, medicamentos, tomada, reacción</td>
+<td><code>dosis_observada</code>: paciente_ficticio, fecha, fase, medicamentos, tomada, reacción</td>
 <td>Calendario de dosis tomadas y omitidas</td>
 <td>PubMed, ClinicalTrials</td>
 </tr>
@@ -886,12 +865,12 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <tr>
 <td>12</td>
 <td>Plan de medicación al alta para el paciente</td>
-<td><code>plan_toma</code>: medicamento, dosis, horario, instrucciones, fin</td>
-<td>Hoja de horarios imprimible y en el móvil</td>
+<td><code>plan_toma</code>: paciente_ficticio, medicamento, dosis, horario, instrucciones, fin</td>
+<td>Hoja de horarios imprimible y en el celular</td>
 <td>MedlinePlus (en español)</td>
 </tr>
 </tbody>
-</table></section><section id="15-rubricas"><h2>15. Rúbricas</h2><p>Cada ítem: <strong>0</strong> = no lo hace; <strong>1</strong> = lo hace con ayuda; <strong>2</strong> = lo hace solo y lo explica.</p>
+</table></section><section id="rubricas"><h2>15. Rúbricas</h2><p>Cada ítem: <strong>0</strong> = no lo hace; <strong>1</strong> = lo hace con ayuda; <strong>2</strong> = lo hace solo y lo explica.</p>
 <h3>Autonomía (8 ítems, máximo 16)</h3>
 <table>
 <thead>
@@ -904,8 +883,8 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 <tbody>
 <tr>
 <td>1</td>
-<td>Crea su repositorio privado desde la plantilla; abre, detiene y reabre su Codespace; sabe dónde ver la cuota</td>
-<td>2 y 7</td>
+<td>Crea su repositorio privado desde la plantilla; abre, detiene, reabre y borra Codespaces; sabe dónde ver la cuota</td>
+<td>2, 7 y 9</td>
 </tr>
 <tr>
 <td>2</td>
@@ -945,6 +924,8 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 </tbody>
 </table>
 <p><strong>Autónomo:</strong> 12 puntos o más, con el ítem 7 en 2 y el ítem 8 en 1 o más, sin que el docente haya tocado su teclado más de una vez. <strong>En camino:</strong> 8 a 11, o el ítem 7 en 1 (sesión remota en la semana 1). <strong>Necesita repetir:</strong> menos de 8, o el ítem 7 en 0.</p>
+<h3>Autoeficacia (antes y después)</h3>
+<p>Anna pasa la misma escala breve de autoeficacia (5 ítems, de 1 a 5: «Soy capaz de… crear mi repositorio / pedir un cambio a la IA y revisarlo / resolver un error / proteger datos y claves / enseñarlo a un compañero») en el bloque 0 y en el bloque 9. Con el consentimiento de cada asistente para usar los resultados de forma anónima, las tres jornadas permiten una comunicación a congreso.</p>
 <h3>Capacidad de enseñar (6 ítems, máximo 12)</h3>
 <table>
 <thead>
@@ -987,14 +968,14 @@ Recuérdame: si mi repositorio es privado, los demás verán la ficha pero no el
 </tr>
 </tbody>
 </table>
-<p><strong>Apto como formador:</strong> 9 puntos o más, con el ítem 6 en 2 y la pareja completando el ciclo en 15 minutos o menos. <strong>Seguimiento a 60 días:</strong> al menos una réplica hecha, con los enlaces a los PR de sus alumnos y la rúbrica de autonomía aplicada por él.</p></section><section id="16-despues-del-taller"><h2>16. Después del taller</h2><ul>
+<p><strong>Apto como formador:</strong> 9 puntos o más, con el ítem 6 en 2 y la pareja completando el ciclo en 15 minutos o menos. <strong>Seguimiento a 60 días:</strong> al menos una réplica hecha, con los enlaces a los PR de sus alumnos y la rúbrica de autonomía aplicada por él.</p></section><section id="despues-del-taller"><h2>16. Después del taller</h2><ul>
 <li><strong>Semana 1:</strong> repita el ciclo solo en su repositorio y envíe el enlace del PR.</li>
 <li><strong>Semanas 2 a 4:</strong> primera réplica con 2 o 3 compañeros de la SPFC, con este kit.</li>
 <li><strong>Mes 2:</strong> sesión en línea de 1 hora entre los 18 formadores para actualizar la lista de modelos gratuitos y compartir problemas.</li>
 <li><strong>Indicador:</strong> porcentaje de formadores que hacen al menos una réplica en 60 días.</li>
 </ul>
-<h3>Módulo de extensión: trabajar en su portátil (16 GB o más)</h3>
-<div class="prompt" id="prompt-P10"><div class="pt"><span>Prompt 10 · Instalación en su portátil (módulo local)</span><button type="button" class="copiar" data-p="P10">Copiar</button></div><pre id="txt-P10">Quiero trabajar con mi aplicación en MI portátil, sin Codespaces. Mi sistema es [Windows 11 / Windows 10 / macOS] y tengo [8 / 16 / 32] GB de RAM.
+<h3>Módulo de extensión: trabajar en su laptop (16 GB o más)</h3>
+<div class="prompt" id="prompt-P10"><div class="pt"><span>Prompt 10 · Instalación en su laptop (módulo local)</span><button type="button" class="copiar" data-p="P10">Copiar</button></div><pre id="txt-P10">Quiero trabajar con mi aplicación en MI laptop, sin Codespaces. Mi sistema es [Windows 11 / Windows 10 / macOS] y tengo [8 / 16 / 32] GB de RAM.
 
 Antes de instalar nada:
 1. Comprueba mi equipo (sistema, RAM libre, espacio en disco, si la virtualización está activada) y dime si cumple: Docker Desktop pide 8 GB de RAM y, en Windows, WSL 2. Si no cumple, dímelo claramente y recomiéndame seguir con Codespaces.
@@ -1011,12 +992,12 @@ Si en algún paso algo falla dos veces, para y explícame qué pasa.</pre></div>
 
 <div class="prompt" id="prompt-P11"><div class="pt"><span>Prompt 11 · Crear el repositorio desde la terminal (ruta local)</span><button type="button" class="copiar" data-p="P11">Copiar</button></div><pre id="txt-P11">(Sólo para la ruta local, si NO creó su repositorio con el botón «Use this template».)
 
-Crea mi repositorio PRIVADO en mi cuenta de GitHub a partir de la plantilla del taller y tráelo a mi portátil:
+Crea mi repositorio PRIVADO en mi cuenta de GitHub a partir de la plantilla del taller y tráelo a mi laptop:
 `gh repo create MI_APLICACION --template spfc-apps/plantilla-app-spfc --private --clone`
 Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y con guiones, por ejemplo «registro-intervenciones»). Después entra en la carpeta, copia .env.example a .env, arranca con `docker compose up -d` y crea el primer issue «Bienvenida: mi aplicación arranca».</pre></div>
 
 <h3>Para dejar la app encendida en internet</h3>
-<p>Codespaces sirve para desarrollar, no para tener la app siempre encendida. Para publicarla (siempre con datos inventados mientras no haya validación y contrato) hay opciones desde gratis (Postgres gratuito en Neon o Supabase, con límites y pausas por inactividad) hasta unos 5-6 € al mes en un servidor pequeño. Las tarjetas peruanas no siempre se aceptan: compruébelo antes. Pídaselo a su IA como un issue más, y revise con ella qué datos quedarían expuestos.</p></section><section id="17-descargas-y-enlaces"><h2>17. Descargas y enlaces</h2><p>Todo está en la web del curso, <strong>spfc-apps.github.io/taller-ia</strong>, para descargarlo y llevárselo:</p>
+<p>Codespaces sirve para desarrollar, no para tener la app siempre encendida. Para publicarla (siempre con datos inventados mientras no haya validación y contrato) hay opciones desde gratis hasta unos 5-6 € al mes en un servidor pequeño. Ojo: Neon o Supabase dan sólo la base de datos gratis (con límites y pausas por inactividad); la API y la pantalla necesitan además dónde ejecutarse. Las tarjetas peruanas no siempre se aceptan: compruébelo antes. Pídaselo a su IA como un issue más, y revise con ella qué datos quedarían expuestos.</p></section><section id="descargas-y-enlaces"><h2>17. Descargas y enlaces</h2><p>Todo está en la web del curso, <strong>spfc-apps.github.io/taller-ia</strong>, para descargarlo y llevárselo:</p>
 <table>
 <thead>
 <tr>
@@ -1048,7 +1029,7 @@ Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y c
 </tr>
 <tr>
 <td>Todos los prompts</td>
-<td>ZIP de ficheros .md</td>
+<td>ZIP de archivos .md</td>
 <td>Para tenerlos a mano o adaptarlos</td>
 </tr>
 <tr>
@@ -1062,7 +1043,7 @@ Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y c
 <td>spfc-apps/galeria-apps</td>
 </tr>
 </tbody>
-</table></section><section id="18-glosario"><h2>18. Glosario</h2><table>
+</table></section><section id="glosario"><h2>18. Glosario</h2><table>
 <thead>
 <tr>
 <th>Palabra</th>
@@ -1072,7 +1053,7 @@ Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y c
 <tbody>
 <tr>
 <td><strong>IA de terminal</strong></td>
-<td>Una IA que, además de conversar, lee ficheros, escribe código y ejecuta comandos en su proyecto (OpenCode, Claude Code, Codex, Copilot CLI)</td>
+<td>Una IA que, además de conversar, lee archivos, escribe código y ejecuta comandos en su proyecto (OpenCode, Claude Code, Codex, Copilot CLI)</td>
 </tr>
 <tr>
 <td><strong>Repositorio</strong></td>
@@ -1080,7 +1061,7 @@ Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y c
 </tr>
 <tr>
 <td><strong>Codespace</strong></td>
-<td>Un ordenador en la nube de GitHub que se abre en el navegador, con su repositorio dentro</td>
+<td>Una computadora en la nube de GitHub que se abre en el navegador, con su repositorio dentro</td>
 </tr>
 <tr>
 <td><strong>Docker</strong></td>
@@ -1124,7 +1105,7 @@ Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y c
 </tr>
 <tr>
 <td><strong>PWA</strong></td>
-<td>Aplicación web que se instala en el móvil como si fuera una app</td>
+<td>Aplicación web que se instala en el celular como si fuera una app</td>
 </tr>
 <tr>
 <td><strong>Retención cero</strong></td>
@@ -1135,7 +1116,7 @@ Antes de ejecutarlo, pregúntame el nombre de la aplicación (en minúsculas y c
 <td>Denominación común internacional del principio activo (en inglés para las APIs de EE. UU.)</td>
 </tr>
 </tbody>
-</table></section><section id="19-que-esta-probado-y-que-no"><h2>19. Qué está probado y qué no</h2><p><strong>Probado por los docentes (21-dic-2026), en local:</strong> la plantilla arranca con Docker; 16 pruebas de la API, 3 de la pantalla y 6 de navegador (ordenador y móvil) en verde en GitHub Actions; el asistente respondió bien usando 3 herramientas con un modelo local de 1,1 GB; OpenCode con un modelo gratuito leyó las tablas por MCP y calculó la media correcta; las 9 APIs públicas adicionales responden sin clave; el ciclo issue → rama → PR → merge se usó para construir la propia plantilla.</p>
+</table></section><section id="que-esta-probado-y-que-no"><h2>19. Qué está probado y qué no</h2><p><strong>Probado por los docentes (21-dic-2026), en local:</strong> la plantilla arranca con Docker; 16 pruebas de la API, 3 de la pantalla y 6 de navegador (computadora y celular) en verde en GitHub Actions; el asistente respondió bien usando 3 herramientas con un modelo local de 1,1 GB; OpenCode con un modelo gratuito leyó las tablas por MCP y calculó la media correcta; las 9 APIs públicas adicionales responden sin clave; el ciclo issue → rama → PR → merge se usó para construir la propia plantilla.</p>
 <p><strong>Probado en un Codespace real (21-dic-2026):</strong> unos <strong>5 minutos</strong> desde «Create codespace» hasta la app funcionando; la app arranca sola (puertos 5173 y 8000) y se ve desde el navegador; OpenCode y Claude Code vienen instalados; OpenCode con un modelo gratuito leyó las tablas por el MCP «mi_app» en 16 segundos; <code>gh issue create</code> funciona con el token del Codespace; memoria usada con todo encendido, 3,4 de 7,9 GB. Fallo encontrado y corregido: la primera imagen (Ubuntu 20.04) no permitía instalar Chromium para que la IA mire la pantalla; la plantilla pasó a Debian 12 y, ya con ella, OpenCode con un modelo gratuito usó el MCP «navegador»: abrió la app, rellenó el formulario y leyó el resultado correcto (ClCr 41,3 mL/min) en 43 segundos. La primera vez que se abre, VS Code pregunta si confía en la carpeta: es su repositorio, se pulsa «Confiar».</p>
 <p><strong>Pendiente de probar antes del taller:</strong> el asistente con OpenRouter gratuito; la instalación de la PWA en un teléfono real; la ruta local en Windows; las fuentes peruanas desde Lima; la lista de modelos gratuitos de retención cero vigente en marzo de 2027.</p>
 <p><em>Ejemplo docente. No validado para uso clínico. Precios y límites consultados en diciembre de 2026: compruébelos antes de pagar. La interpretación regulatoria es orientativa y no sustituye una consulta a DIGEMID ni a un abogado.</em></p></section>
